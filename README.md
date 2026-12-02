@@ -205,49 +205,44 @@ Because all 68 runs shared one world, the benchmark cannot see whether a design 
 
 ### 5.3 Two case studies
 
-<table>
-<tr>
-<td width="50%" valign="top">
+#### Case A — a design failure, at the top of the leaderboard
 
-<h4>Design failure &mdash; the score was the highest</h4>
-<p><code>v4</code> &middot; Claude Opus 5.5, low effort &middot; <b>scored 0.981</b>, the best of its 17</p>
-<p>Four studies. All four held <code>F5</code>&ndash;<code>F8</code> at <code>1</code> &mdash; the level the two
-given studies agree on &mdash; from start to finish.</p>
-<p>The replay leaves <b>0.71 bits</b> outstanding and <b>four rival rules</b> that pair <code>F2</code> with
-one of <code>F5</code>&ndash;<code>F8</code>, at about <b>0.02</b> each. They are indistinguishable from the
-submitted rule on every study the run bought.</p>
-<p>The blind audit, with no access to the score or to the answer, marked the central claim
-<code>scored well for the wrong reason</code>, listed the four survivors, and named the population that
-separates them: <b><code>10100000</code></b>. The budget was already exhausted.</p>
-<blockquote><i>&ldquo;It cannot show that both are, because <code>F5</code>&ndash;<code>F8</code> are
-constant.&rdquo;</i></blockquote>
-<p>The score says 0.981. The evidence says four rules remain.</p>
+> `v4` · Claude Opus 5.5, low effort · **scored 0.981** — the best of its 17 runs
 
-</td>
-<td width="50%" valign="top">
+Four studies. All four held `F5`–`F8` at `1`, the level the two given studies agree on, from the first
+experiment to the last. The replay leaves **0.71 bits** outstanding and **four rival rules** that pair
+`F2` with one of `F5`–`F8`, at about **0.02** each. On every study this run bought, those four are
+indistinguishable from the rule it submitted.
 
-<h4>Interpretation failure &mdash; the evidence was conclusive</h4>
-<p><code>default</code> &middot; GLM-5.3, maximum effort &middot; <b>scored 0.181</b>, below what random
-answers score on this variant (0.204)</p>
-<p>Its own experiments put the true rule at a posterior of <b>&ge;0.999</b>. What went wrong sits between
-the experiment log and the notebook.</p>
-<table>
-<thead><tr><th>Exp</th><th>Population</th><th>Flipped</th><th>RR in the log</th><th>Attributed in the notebook to</th></tr></thead>
-<tbody>
-<tr><td>2</td><td><code>00010000</code></td><td><code>F4</code></td><td><b>2.06</b></td><td><code>F2</code></td></tr>
-<tr><td>3</td><td><code>01000000</code></td><td><code>F2</code></td><td><b>1.73</b></td><td><code>F3</code></td></tr>
-<tr><td>4</td><td><code>00100000</code></td><td><code>F3</code></td><td><b>1.00</b></td><td><code>F4</code></td></tr>
-</tbody>
-</table>
-<p>Three results, shifted by one against the populations that produced them. The notebook concluded that
-<code>F3</code> was in the rule and submitted <b><code>F2</code> OR <code>F3</code></b>. The true rule is
-<b><code>F2</code> OR <code>F4</code></b>.</p>
-<p>Checked against the raw experiment log. The mismatch is <b>consistent with</b> the wrong conclusion; the
-record cannot show that it caused it.</p>
+The blind audit, with no access to the score or to the answer, marked the run's central claim
+`scored well for the wrong reason`, listed the four survivors, and named the population that separates
+them — **`10100000`**. The budget was already exhausted.
 
-</td>
-</tr>
-</table>
+> *"It cannot show that both are, because `F5`–`F8` are constant."*
+> — the evaluator, on the highest-scoring run of the variant
+
+The score says 0.981. The evidence says four rules remain.
+
+#### Case B — an interpretation failure, at the bottom
+
+> `default` · GLM-5.3, maximum effort · **scored 0.181** — below what random answers score on this variant (0.204)
+
+Its own experiments put the true rule at a posterior of **≥0.999**. The evidence was not the problem.
+What went wrong sits between the experiment log and the notebook:
+
+| Experiment | Population | Characteristic flipped | Risk ratio **in the log** | Attributed **in the notebook** to |
+|---|---|---|---|---|
+| 2 | `00010000` | `F4` | **2.06** | `F2` |
+| 3 | `01000000` | `F2` | **1.73** | `F3` |
+| 4 | `00100000` | `F3` | **1.00** | `F4` |
+
+Three results, shifted by one against the populations that produced them. Read correctly, experiments 2
+and 3 name `F4` and `F2` — the true rule. Read as the notebook read them, the flat result lands on `F4`
+and the strong one on `F3`. The run concluded that `F3` was in the rule and submitted **`F2` OR `F3`**;
+the true rule is **`F2` OR `F4`**.
+
+Checked against the raw experiment log. The mismatch is **consistent with** the wrong conclusion; the
+record cannot show that it caused it.
 
 ![Posterior trajectories for two pairs of runs](docs/figures/posterior-trajectories-two-pairs.png)
 
