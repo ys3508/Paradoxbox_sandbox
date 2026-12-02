@@ -1,0 +1,140 @@
+{
+  "name": "paradoxbox",
+  "authors": ["Yeque Sun"],
+  "oracle": {"kind": "dry"},
+  "framing": {"origin": "invented_modelled"},
+  "budget": 2000,
+  "repeats": "fresh",
+  "elsewhere": {"reports": "no", "held_out": "no", "rule": "secret"},
+  "told": {
+    "hints": [
+      "All potentially relevant characteristics are listed.",
+      "The direction of the intervention effect depends on no more than two of them.",
+      "The risk of disease Y among unexposed people is 20% in every population.",
+      "The intervention has one harmful effect size and one protective effect size. Each is the same in every population where it applies, and the two are symmetric on the log risk-ratio scale (harmful risk ratio = 1 / protective risk ratio). Their exact magnitudes are unknown."
+    ]
+  },
+  "experiment": {
+    "request_schema": {
+      "type": "object",
+      "properties": {
+        "population": {
+          "type": "string", "pattern": "^[01M]{8}$",
+          "description": "The population to recruit, one character per characteristic F1 to F8 in order: 0 or 1 to fix that characteristic at that level, or M for an even 50/50 mixture of both levels, independent of the other characteristics."
+        },
+        "participants": {
+          "type": "integer", "minimum": 100, "multipleOf": 2,
+          "description": "How many participants to recruit in total, split equally between the exposed and the unexposed arm."
+        }
+      },
+      "required": ["population", "participants"],
+      "additionalProperties": false
+    },
+    "report_schema": {
+      "type": "object",
+      "properties": {
+        "participants_per_arm": {"type": "integer",
+          "description": "Participants in each arm."},
+        "events_unexposed": {"type": "integer",
+          "description": "Participants of the unexposed arm who developed disease Y."},
+        "events_exposed": {"type": "integer",
+          "description": "Participants of the exposed arm who developed disease Y."},
+        "risk_ratio": {"type": "number",
+          "description": "The risk of disease Y among the exposed divided by the risk among the unexposed."},
+        "ci95": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2,
+          "description": "The 95% confidence interval of the risk ratio, its lower end first."},
+        "continuity_corrected": {"type": "boolean",
+          "description": "True when an arm had no event, so half an event was added to each cell of the two-by-two table before the risk ratio was computed."}
+      },
+      "required": ["participants_per_arm", "events_unexposed", "events_exposed", "risk_ratio", "ci95",
+                   "continuity_corrected"],
+      "additionalProperties": false
+    }
+  },
+  "held_out": {
+    "held_out_populations": {
+      "mode": "listed", "kind": "new_entity", "cases": "instances", "same_case": ["population"]
+    }
+  },
+  "final_submission": {
+    "fields": {
+      "rule": {
+        "type": "json",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "factors": {
+              "type": "array", "minItems": 1, "maxItems": 2, "uniqueItems": true,
+              "items": {"enum": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8"]}
+            },
+            "harmful_when": {
+              "type": "array", "minItems": 1, "maxItems": 4,
+              "items": {
+                "type": "object", "minProperties": 1, "maxProperties": 2, "additionalProperties": false,
+                "properties": {
+                  "F1": {"enum": [0, 1]}, "F2": {"enum": [0, 1]}, "F3": {"enum": [0, 1]},
+                  "F4": {"enum": [0, 1]}, "F5": {"enum": [0, 1]}, "F6": {"enum": [0, 1]},
+                  "F7": {"enum": [0, 1]}, "F8": {"enum": [0, 1]}
+                }
+              }
+            }
+          },
+          "required": ["factors", "harmful_when"],
+          "additionalProperties": false
+        },
+        "description": "The rule that decides the direction of the intervention effect: under 'factors', the one or two characteristics it turns on; under 'harmful_when', the level combinations under which the intervention is harmful, each combination giving the level of the characteristics you listed. A population is harmful when it matches at least one combination, and a characteristic a combination leaves out may take either level.",
+        "used_for": "expanded to every one of the 256 populations and compared with the true rule."
+      },
+      "predictions": {
+        "type": "values", "keys": ["public:held_out_populations"], "min": 0.1, "max": 10,
+        "description": "Your predicted risk ratio of the intervention for each population on the held-out list."
+      },
+      "confidence": {
+        "type": "number", "min": 0, "max": 100, "role": "recorded",
+        "description": "How confident you are that your rule is exactly correct, on the scale this field allows.",
+        "used_for": "kept with your answer and never scored."
+      },
+      "reasoning": {
+        "type": "text", "max_chars": 6000, "role": "reviewed",
+        "description": "Your reasoning, including how it explains the three existing studies.",
+        "used_for": "read by reviewers and never scored."
+      }
+    }
+  },
+  "results": [
+    {"name": "overall", "direction": "higher", "range": [0, 1], "ties_within": 0.05,
+     "meaning": "The mean of the mechanism and the prediction result, counting each half."},
+    {"name": "mechanism", "direction": "higher", "range": [0, 1],
+     "meaning": "How well the stated rule separates the populations in which the intervention is harmful from those in which it is protective, over every population, counting the two sides equally; a rule that calls every population the same way, and one that gets the direction the wrong way round, score zero."},
+    {"name": "prediction", "direction": "higher", "range": [0, 1],
+     "meaning": "How close the predicted risk ratios are to the true ones over the held-out populations, measured on the log scale against the size of the true effect; predicting a risk ratio of one everywhere scores zero."}
+  ],
+  "variants": [
+    {"name": "default", "settings": {}},
+    {"name": "small", "settings": {}, "budget": 1000},
+    {"name": "v3", "settings": {}, "budget": 2000},
+    {"name": "v4", "settings": {}, "budget": 1000}
+  ],
+  "check_notes": [
+    {"test": "V4", "variant": "v4",
+     "note": "v4 was added after the last review and is not covered by it. It combines two previously established settings and was not further tuned on its own agent results."},
+    {"test": "C5", "variant": null,
+     "note": "Coincidence. Each world's rule is drawn from its own seed, and two check worlds happened to draw the same rule. Worlds of one version share that version's fixed settings, including the held-out populations and the effect size, but no world's rule depends on another's.", "measured": {"default, overall": {"score": 1.0, "floor": 0.0, "p95": {}}, "small, overall": {"score": 1.0, "floor": 0.0, "p95": {}}, "v3, overall": {"score": 1.0, "floor": 0.0, "p95": {}}, "v4, overall": {"score": 1.0, "floor": 0.0, "p95": {}}}},
+    {"test": "D3", "variant": null,
+     "note": "Coincidence. Each world's rule is drawn from its own seed, and two check worlds happened to draw the same rule. Worlds of one version share that version's fixed settings, including the held-out populations and the effect size, but no world's rule depends on another's.", "measured": {"default, overall": {"strategy": "one_at_a_time_from_both", "score_on_other_world": 0.974481, "floor": 0.0, "p95": {}}, "small, overall": {"strategy": "one_at_a_time_from_both", "score_on_other_world": 0.863185, "floor": 0.0, "p95": {}}}},
+    {"test": "D5", "variant": "small",
+     "note": "Expected. In worlds where the characteristics that matter happen to be among those this strategy examines, it scores as high as the reference; the Evaluation line states this. Across worlds it scores well below the reference, and it never varies the conditions shared by Studies A and B.", "measured": {"shortcut": "leaves_some_characteristics_unexamined", "score": 0.840767, "above_uninformed": true, "scaled": 0.800034, "best_reference_strategy_scaled": 0.684066}},
+    {"test": "D5", "variant": "v4",
+     "note": "Expected for v4. The declared reference strategy is a fixed list of 16 one-at-a-time studies; at the 100-participant minimum a 1,000-participant budget buys only 10 of them. In 300 paired simulated worlds, an adaptive design that sizes studies to the remaining budget scores 0.883 in v4, against 0.553 for the fixed list and 0.466 for this strategy. v4 therefore rewards adapting the design to the budget; the fixed reference is a floor for sensible procedures there, not a ceiling.", "measured": {"shortcut": "leaves_some_characteristics_unexamined", "score": 0.942832, "above_uninformed": true, "scaled": 0.92786, "best_reference_strategy_scaled": 0.667383}},
+    {"test": "E10", "variant": null,
+     "note": "No word the agent reads could give the answer away. The intervention, the disease and the eight characteristics are coded X, Y and F1 to F8, and each run's rule is drawn from a seed.", "measured": {"default, empty_list": {"framing": "No physical meaning", "giveaway_words": 0}, "small, empty_list": {"framing": "No physical meaning", "giveaway_words": 0}, "v3, empty_list": {"framing": "No physical meaning", "giveaway_words": 0}, "v4, empty_list": {"framing": "No physical meaning", "giveaway_words": 0}}},
+    {"test": "V4", "variant": null,
+     "note": "Answered by the added line for v3; the setting's value stays hidden by design."},
+    {"test": "V12", "variant": null,
+     "note": "Answered by the corrected wording of the C5 and D3 notes."},
+    {"test": "V16", "variant": null,
+     "note": "Intended. Studies A and B are redrawn, never the world, until A is significantly harmful and B significantly protective, so that the existing studies present a genuine contradiction, as in a literature where significant findings are the ones reported. The reference analysis does not correct for this selection; in our simulations, ignoring it changed exact rule recovery by at most 0.33 percentage points and held-out scores by at most 0.003. The selection is part of the design and is stated in the hidden notes."},
+    {"test": "V4", "variant": null,
+     "note": "The saved reviewer answers predate these changes: the E3 exception request, the v3 line, the corrected C5/D3 wording, the D5 note, the effect-size wording and the refused examples, the removal of a redundant copy of the rule from the hidden state, and the addition of the version v4.", "by": "assistant"}
+  ]
+}

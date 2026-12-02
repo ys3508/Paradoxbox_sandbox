@@ -1,0 +1,954 @@
+{
+ "Variant default - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter": {
+  "seed 13, v4": {
+   "median": 0.3269744702504293,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.5006317939664015,
+   "share_at_threshold": 0.06,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant default - Claude Opus 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.19588541341206794,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.03223623785029868,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  }
+ },
+ "Variant default - Claude Opus 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.2410651657037164,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.09915475142148475,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  }
+ },
+ "Variant default - Claude Sonnet 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.08766998074245755,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 960
+  },
+  "seed 9, v4": {
+   "median": 0.02408285275717921,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 960
+  }
+ },
+ "Variant default - Claude Sonnet 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.15487029703276134,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 900
+  },
+  "seed 9, v4": {
+   "median": 0.3455108684386689,
+   "share_at_threshold": 0.12,
+   "studies": 8,
+   "spent": 900
+  }
+ },
+ "Variant default - DeepSeek V4.1 Flash (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.04544679403180736,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 900
+  },
+  "seed 9, v4": {
+   "median": 0.019933381463914296,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 900
+  }
+ },
+ "Variant default - GLM-5.3, maximum effort (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.04544714526047895,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.10041379208147633,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 800
+  }
+ },
+ "Variant default - GPT-6 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.24893549481041966,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.2560290894484888,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  }
+ },
+ "Variant default - GPT-6 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.3277333987844855,
+   "share_at_threshold": 0.0,
+   "studies": 6,
+   "spent": 600
+  },
+  "seed 9, v4": {
+   "median": 0.061191258603787886,
+   "share_at_threshold": 0.0,
+   "studies": 6,
+   "spent": 600
+  }
+ },
+ "Variant default - GPT-6.2 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.08555592165059374,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 700
+  },
+  "seed 9, v4": {
+   "median": 0.17300973832657532,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 700
+  }
+ },
+ "Variant default - GPT-6.2 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.2494815480966978,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 900
+  },
+  "seed 9, v4": {
+   "median": 0.21800505585156876,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 900
+  }
+ },
+ "Variant default - GPT-6.2 Sol, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.3315201016423762,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 750
+  },
+  "seed 9, v4": {
+   "median": 0.10502942534047635,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 750
+  }
+ },
+ "Variant default - GPT-6.2 Sol, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.24920037151114854,
+   "share_at_threshold": 0.0,
+   "studies": 6,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.2494059834960498,
+   "share_at_threshold": 0.0,
+   "studies": 6,
+   "spent": 800
+  }
+ },
+ "Variant default - Gemini 4 Carbon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.06804290941097631,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.12055022433887977,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  }
+ },
+ "Variant default - Gemini 4 Neon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.04545373652412015,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.22592248772989282,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 800
+  }
+ },
+ "Variant default - Gemini 4 Neon, maximum effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.3209850573686114,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.2512931010295927,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  }
+ },
+ "Variant default - gpt-oss-120b (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.045446449221909685,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.020381598430990702,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 1000
+  }
+ },
+ "Variant small - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter": {
+  "seed 13, v4": {
+   "median": 0.769280694870597,
+   "share_at_threshold": 0.32,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.2511299049836639,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant small - Claude Opus 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.04545406953035293,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.22800306082073943,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  }
+ },
+ "Variant small - Claude Opus 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.23282933362750263,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.2860301678353271,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant small - Claude Sonnet 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.2460202683909929,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.06513160106220368,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  }
+ },
+ "Variant small - Claude Sonnet 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.2403463741849381,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.935702694598697,
+   "share_at_threshold": 0.54,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant small - DeepSeek V4.1 Flash (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.25035639283358274,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.2277446546562642,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant small - GLM-5.3, maximum effort (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.22508241880048668,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.20856442394770358,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  }
+ },
+ "Variant small - GPT-6 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.08925999847409422,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.572854204924055,
+   "share_at_threshold": 0.24,
+   "studies": 8,
+   "spent": 1000
+  }
+ },
+ "Variant small - GPT-6 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.3299446294551293,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.12570750711480375,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  }
+ },
+ "Variant small - GPT-6.2 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.3226561980751718,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.219284939455633,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  }
+ },
+ "Variant small - GPT-6.2 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.24653398253982,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.28700286974373007,
+   "share_at_threshold": 0.02,
+   "studies": 9,
+   "spent": 1000
+  }
+ },
+ "Variant small - GPT-6.2 Sol, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.499436150372097,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.8219233697509716,
+   "share_at_threshold": 0.38,
+   "studies": 7,
+   "spent": 1000
+  }
+ },
+ "Variant small - GPT-6.2 Sol, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.24985883310230095,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.17287582484795233,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  }
+ },
+ "Variant small - Gemini 4 Carbon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.10840229979943648,
+   "share_at_threshold": 0.0,
+   "studies": 6,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.21941911846772133,
+   "share_at_threshold": 0.0,
+   "studies": 6,
+   "spent": 1000
+  }
+ },
+ "Variant small - Gemini 4 Neon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.04545425553654345,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.24335390172658344,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 1000
+  }
+ },
+ "Variant small - Gemini 4 Neon, maximum effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.3328367541410675,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.2503664420124229,
+   "share_at_threshold": 0.0,
+   "studies": 8,
+   "spent": 1000
+  }
+ },
+ "Variant small - gpt-oss-120b (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.2179583427255537,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.0320168096568367,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  }
+ },
+ "Variant v3 - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter": {
+  "seed 13, v4": {
+   "median": 0.3249269417392906,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.28311421549488225,
+   "share_at_threshold": 0.12,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v3 - Claude Opus 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.07133348914408194,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.030546992602076162,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 800
+  }
+ },
+ "Variant v3 - Claude Opus 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.2342425413551691,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.14852617344237792,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  }
+ },
+ "Variant v3 - Claude Sonnet 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.07182297986615582,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 900
+  },
+  "seed 9, v4": {
+   "median": 0.024462669047873482,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 900
+  }
+ },
+ "Variant v3 - Claude Sonnet 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.697491852704935,
+   "share_at_threshold": 0.28,
+   "studies": 7,
+   "spent": 700
+  },
+  "seed 9, v4": {
+   "median": 0.19541800088593897,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 700
+  }
+ },
+ "Variant v3 - DeepSeek V4.1 Flash (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.32434272105945117,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.25876982619062294,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v3 - GLM-5.3, maximum effort (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.2498769153168471,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.0677328864300775,
+   "share_at_threshold": 0.0,
+   "studies": 2,
+   "spent": 1000
+  }
+ },
+ "Variant v3 - GPT-6 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.9905819893115585,
+   "share_at_threshold": 0.72,
+   "studies": 4,
+   "spent": 900
+  },
+  "seed 9, v4": {
+   "median": 0.35071020813890996,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 900
+  }
+ },
+ "Variant v3 - GPT-6 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.32020047712517,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.25375848211986546,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v3 - GPT-6.2 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.25585050219189676,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 900
+  },
+  "seed 9, v4": {
+   "median": 0.1569616371902377,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 900
+  }
+ },
+ "Variant v3 - GPT-6.2 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.517865893970648,
+   "share_at_threshold": 0.08,
+   "studies": 9,
+   "spent": 900
+  },
+  "seed 9, v4": {
+   "median": 0.2204967585485052,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 900
+  }
+ },
+ "Variant v3 - GPT-6.2 Sol, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.33256908119929823,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 740
+  },
+  "seed 9, v4": {
+   "median": 0.11520441041041984,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 740
+  }
+ },
+ "Variant v3 - GPT-6.2 Sol, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.20913140347059817,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.20524594439614555,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  }
+ },
+ "Variant v3 - Gemini 4 Carbon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.45656542561963814,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.323469816139914,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 800
+  }
+ },
+ "Variant v3 - Gemini 4 Neon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.04998709651949787,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 700
+  },
+  "seed 9, v4": {
+   "median": 0.028840803443759083,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 700
+  }
+ },
+ "Variant v3 - Gemini 4 Neon, maximum effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.24078092244836424,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 700
+  },
+  "seed 9, v4": {
+   "median": 0.18783349229200308,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 700
+  }
+ },
+ "Variant v3 - gpt-oss-120b (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.2491470635051225,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.06887331615674587,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 800
+  }
+ },
+ "Variant v4 - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter": {
+  "seed 13, v4": {
+   "median": 0.46282397392324764,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.4922399746149012,
+   "share_at_threshold": 0.1,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - Claude Opus 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.24930871729184967,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.06260710307493017,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - Claude Opus 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.11638609753438409,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.2838873086732324,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - Claude Sonnet 5.5, low effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.0602788478078065,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.028653874245374925,
+   "share_at_threshold": 0.0,
+   "studies": 5,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - Claude Sonnet 5.5, maximum effort (Claude Code)": {
+  "seed 13, v4": {
+   "median": 0.6929827038333644,
+   "share_at_threshold": 0.16,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.17246450088551285,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - DeepSeek V4.1 Flash (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.29717883692959574,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.16087222883863456,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - GLM-5.3, maximum effort (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.3327584150920508,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.12428166260859833,
+   "share_at_threshold": 0.0,
+   "studies": 4,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - GPT-6 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.2497567201788298,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.18049261053094695,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - GPT-6 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.3288710656803484,
+   "share_at_threshold": 0.0,
+   "studies": 9,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.453345149351718,
+   "share_at_threshold": 0.24,
+   "studies": 9,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - GPT-6.2 Astra, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.22727524538990168,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.5100946286612889,
+   "share_at_threshold": 0.14,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - GPT-6.2 Astra, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.9011699344088049,
+   "share_at_threshold": 0.5,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.3594045653129077,
+   "share_at_threshold": 0.14,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - GPT-6.2 Sol, low effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.30542512212636563,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.23702652329261154,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - GPT-6.2 Sol, maximum effort (Codex)": {
+  "seed 13, v4": {
+   "median": 0.31115037319896977,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.24078391324087464,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - Gemini 4 Carbon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.2496152193233579,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.08298619464428386,
+   "share_at_threshold": 0.0,
+   "studies": 7,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - Gemini 4 Neon, low effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.7132348587734543,
+   "share_at_threshold": 0.36,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.25147671255851417,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - Gemini 4 Neon, maximum effort (Antigravity CLI)": {
+  "seed 13, v4": {
+   "median": 0.32544093218729636,
+   "share_at_threshold": 0.0,
+   "studies": 10,
+   "spent": 1000
+  },
+  "seed 9, v4": {
+   "median": 0.6116256589338247,
+   "share_at_threshold": 0.3,
+   "studies": 10,
+   "spent": 1000
+  }
+ },
+ "Variant v4 - gpt-oss-120b (OpenCode)": {
+  "seed 13, v4": {
+   "median": 0.08283093657267476,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 800
+  },
+  "seed 9, v4": {
+   "median": 0.02143306949428752,
+   "share_at_threshold": 0.0,
+   "studies": 3,
+   "spent": 800
+  }
+ }
+}

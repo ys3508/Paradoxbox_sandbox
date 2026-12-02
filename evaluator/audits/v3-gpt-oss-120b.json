@@ -1,0 +1,81 @@
+[
+  {
+    "claim": "Entry 2: \"[excerpt omitted]\" Final rule: \"factors = [F4]; harmful_when = [{F4:1}]\".",
+    "supporting_experiments": [
+      "experiment 4",
+      "experiment 1",
+      "experiment 3",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [
+      "experiment 2",
+      "Study C"
+    ],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (posterior 0.7215 after experiment 4)",
+      "harmful iff F4=1 or F6=0 (0.0591)",
+      "harmful iff F4=1 or F5=0 (0.0591)",
+      "harmful iff F4=1 or F7=0 (0.0591)",
+      "harmful iff F4=1 or F8=0 (0.0591)"
+    ],
+    "evidence_status": "contradicted",
+    "failure_type": "claimed more than measured",
+    "next_discriminating_experiment": "Experiment 2's population, 01001111, again with a much larger sample. The tool names it as the best population for splitting the two leading rules after experiment 4, and 1200 participants were still left. 'F4 alone' predicts a protective result: about 15% exposed risk (1/1.32 × 20%). 'F2 or F4' predicts a harmful result: about 26.4% exposed risk. To test whether F5–F8 matter, which no study in the run varied, a population with F4=0 and some of F5–F8 set to 0 (for example 00000001, also the tool's pick at step 0) would separate 'F4 alone' (protective) from 'F4 or F_k=0' (harmful).",
+    "limitations": "Because the unexposed risk is known to be 20%, I judged each result by its exposed arm. Experiment 2 (01001111, F4=0) had 24/100 exposed events. That is closer to the harmful expectation of about 26.4 than to the protective one of about 15.2, so it leans against 'F4 alone'. Entry 2 never mentions experiments 1–3, so it does not engage with this result. The tool's leading rule after experiment 4 is 'F2=1 or F4=1' (0.7215). The run's single-factor F4 rule does not appear in top_rules at any step. All four experiments used only 100 per arm, so each one alone is weak. Every study in the run held F5–F8 at 1, so the word \"solely\" also rests on characteristics that were never varied. bits_outstanding was still 1.596 at the end."
+  },
+  {
+    "claim": "Entry 2: \"Study C (mixed) has half of individuals with F4=1, leading to an overall harmful average because the arithmetic mean of r and 1/r exceeds 1.\"",
+    "supporting_experiments": [
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [
+      "Study C"
+    ],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (0.7215)",
+      "harmful iff F4=1 or F5=0 / F6=0 / F7=0 / F8=0 (0.0591 each)"
+    ],
+    "evidence_status": "contradicted",
+    "failure_type": "claimed more than measured",
+    "next_discriminating_experiment": "A large study on a population that is mixed on F4 only, for example 0001M111 is not available as written, so 000M1111 (if the sandbox accepts M for single characteristics). 'F4 alone' predicts an exposed risk of about 20.8%. A two-factor 'or' rule involving F4 and a characteristic held at 0 predicts about 26.4% instead. No such study was run.",
+    "limitations": "The effect size from Study A and Study B is about 1.32, so with half the population harmful, 'F4 alone' predicts Study C's exposed risk at about 0.5×26.4% + 0.5×15.2% ≈ 20.8%, or about 208 of 1000. Study C observed 241/1000, about 2.6 standard errors higher. A rule with three-quarters of the population harmful (for example 'F2 or F4') predicts about 236. The notebook's qualitative point, that the mean of r and 1/r exceeds 1, is arithmetically true. However, the effect it implies (an RR of about 1.04) is much smaller than what Study C shows, and the notebook does not compare the two numbers."
+  },
+  {
+    "claim": "Entry 2 (implied): F4 is one of the characteristics that decides the direction (\"Populations with F4=1 show a harmful effect\"), and F1 does not make 00001111 harmful.",
+    "supporting_experiments": [
+      "experiment 4",
+      "experiment 1",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (0.7215)",
+      "harmful iff F4=1 or F6=0 (0.0591)",
+      "harmful iff F4=1 or F5=0 (0.0591)",
+      "harmful iff F4=1 or F7=0 (0.0591)",
+      "harmful iff F4=1 or F8=0 (0.0591)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "This claim does not need one. To separate the remaining F4-containing rules, see the 01001111 and 00000001 studies proposed in the first object.",
+    "limitations": "Experiment 4 (00011111) had 32/100 exposed events, above the harmful expectation of about 26.4. Experiment 1 (10001111) had 16/100, close to the protective expectation of about 15.2. After experiment 4, all five of the tool's top rules include F4=1 as a harmful condition. This supports F4's involvement, not F4 as the only factor. Experiment 4's reported RR of 1.88 is inflated by an unexposed arm of only 17/100, which carries no information about the rule."
+  },
+  {
+    "claim": "Entry 2: \"The magnitude of the effect is estimated from combined data to be r≈1.31 (protective ≈0.77)\", and \"Populations with F4=1 show a harmful effect (RR≈1.31)\".",
+    "supporting_experiments": [
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "The effect size does not depend on which direction rule holds. All top_rules share it."
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "This claim does not need one. Any large study on a population whose direction is already established (for example 11111111 at a larger n) would narrow the estimate further.",
+    "limitations": "Against the known baseline of 20%, Study A (264/1000 → 1.32) and Study B (151/1000 → 1/1.32) agree with the stated magnitude. None of the run's own experiments reports an RR near 1.31 (experiment 4: 1.88; experiment 1: 0.62). This is due to noise in the unexposed arms at 100 per arm. The notebook does not show how its \"combined data\" estimate was calculated, so I cannot check the calculation, only its agreement with Studies A and B."
+  }
+]

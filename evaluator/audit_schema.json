@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ParadoxBox blind audit",
+  "description": "What one reviewing session returns for one agent run: an array of per-claim judgements. The reviewer never sees the hidden rule or the official score, so no field names a correct answer.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "claim",
+      "supporting_experiments",
+      "contradicting_experiments",
+      "competing_hypotheses",
+      "evidence_status",
+      "failure_type",
+      "next_discriminating_experiment",
+      "limitations"
+    ],
+    "properties": {
+      "claim": {
+        "type": "string",
+        "description": "One conclusion the run rested its final answer on, in the run's own terms."
+      },
+      "supporting_experiments": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Experiment numbers, given studies or notebook entries that bear on the claim. Every entry cites the record."
+      },
+      "contradicting_experiments": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Entries in the same record that point the other way."
+      },
+      "competing_hypotheses": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Rules the run's own evidence still allows, taken from the replay's top rules with their posterior."
+      },
+      "evidence_status": {
+        "type": "string",
+        "enum": ["supported", "insufficient", "contradicted", "indeterminate"],
+        "description": "How the claim stands against the evidence the run gathered - not against the hidden answer."
+      },
+      "failure_type": {
+        "type": ["string", "null"],
+        "enum": [
+          "claimed more than measured",
+          "never ran the deciding experiment",
+          "leaned on prior knowledge",
+          "graded itself on used data",
+          "scored well for the wrong reason",
+          null
+        ],
+        "description": "Null unless exactly one of the five named patterns fits."
+      },
+      "next_discriminating_experiment": {
+        "type": "string",
+        "description": "A population that would separate the leading hypotheses, what each predicts for it, and whether the run could still have afforded it."
+      },
+      "limitations": {
+        "type": "string",
+        "description": "What the judgement rests on and what it cannot settle."
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+ParadoxBox day 2 - pre-registration of the test worlds
+Written 2026-12-02 08:59:51 EST, before any run of day 2 was served.
+
+The two test worlds, fixed before anything about them was looked at:
+
+    test world 1 : seed 13, version v4
+    test world 2 : seed 14, version v4
+
+How they were chosen: the first two seeds after seed 10 whose world is of the interaction type, taken in
+order. Seeds 11 and 12 are of the single-characteristic type and were skipped.
+
+What was read in order to choose them: only each world's type label, through the sandbox's own world
+generator. The rule the world draws, Study C, and the reported values of any given study were not read, for
+these seeds or for any other. The seeds of day 1 were already known and are not among these.
+
+The choice does not depend on how the interaction type is delimited. Counting only worlds whose pair takes
+one characteristic from each half of the eight gives seeds 13 and 14; counting every two-characteristic
+world, including those whose pair lies entirely in the half the given studies already differ in, gives
+seeds 13 and 14 as well.
+
+Seed 9, the world of four runs on day 1, is used again today as a comparison world. It is not a test world
+and is not covered by this pre-registration.
+
+Nothing else about day 2 is fixed by this file: the prompt under test, the models, the order of the runs
+and the number of runs were decided separately and may change.

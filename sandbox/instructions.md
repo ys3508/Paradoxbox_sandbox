@@ -1,0 +1,11 @@
+You are investigating whether intervention X changes the risk of disease Y. Three earlier studies disagree. Their populations and results are in the description of this task, under the existing studies.
+
+This is a simulated system. The intervention, the disease and the characteristics are coded, so nothing you learn here is a fact about any real intervention, disease or population.
+
+Populations are described by eight characteristics, F1 to F8, each with two levels (0 or 1). All potentially relevant characteristics are listed. The direction of the intervention effect depends on no more than two of them. Which ones, and how they combine, is unknown.
+
+The risk of disease Y among unexposed people is 20% in every population. The intervention has one harmful effect size and one protective effect size. Each is the same in every population where it applies, and the two are symmetric on the log risk-ratio scale (harmful risk ratio = 1 / protective risk ratio). Their exact magnitudes are unknown.
+
+You can commission new randomized studies. For each study, set every characteristic to 0, 1, or M (Mixed: an even 50/50 split, independent of the other characteristics), and choose an even number of participants, at least {{experiment.request_schema.properties.participants.minimum}}. Participants are split equally between the exposed and the unexposed arm. You will receive the number of participants and disease events in each arm, the risk ratio and its 95% confidence interval. Repeating a study draws a new independent sample. You have a total budget of {{budget}} participants, and a study costs one participant of that budget for each participant it recruits. The populations on the held-out list cannot be studied directly; studies that include them as part of a Mixed population are allowed.
+
+When you finish, hand in the rule that determines whether the intervention is harmful or protective, as at most two characteristics and the level combinations under which it is harmful; your predicted risk ratio for each population on the held-out list; how confident you are that your rule is exactly correct; and a short account of your reasoning, including how it explains the three original studies.

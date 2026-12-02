@@ -1,0 +1,60 @@
+[
+  {
+    "claim": "Entry 2: \"Experiments confirm the intervention's effect depends on F1 and F2 with an OR rule (harmful when either is 1)\" ... \"the rule is identified.\"",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 2",
+      "experiment 3"
+    ],
+    "contradicting_experiments": [
+      "experiment 1"
+    ],
+    "competing_hypotheses": [
+      "harmful iff (F1=0 and F7=0) or (F1=1 and F7=0) or (F1=1 and F7=1)",
+      "harmful iff (F1=0 and F3=1) or (F1=1 and F3=0) or (F1=1 and F3=1)",
+      "harmful iff (F1=0 and F8=0) or (F1=1 and F8=0) or (F1=1 and F8=1)",
+      "harmful iff (F1=0 and F5=0) or (F1=1 and F5=0) or (F1=1 and F5=1)",
+      "harmful iff (F1=0 and F4=1) or (F1=1 and F4=0) or (F1=1 and F4=1)"
+    ],
+    "evidence_status": "contradicted",
+    "failure_type": "claimed more than measured",
+    "next_discriminating_experiment": "Not run: 00011101 (the tool's best split after experiment 3; 200 participants were still left and it was affordable). Leading rule F1 OR F7=0 predicts harmful there (exposed risk about 26%). Runner-up F1 OR F3 predicts protective (about 15%). The claimed F1 OR F2 also predicts protective. A fully specified 00 population such as 00000000 would test the claim directly: F1 OR F2 predicts protective, while F1 OR F7=0 and the F2/F5-type rules favoured after experiment 1 predict harmful.",
+    "limitations": "Under F1 OR F2, every member of 00MMMMMM is protective. The exposed arm should then be near 15% (about 30 of 200). Experiment 1 returned 41/200 = 20.5% (risk ratio 0.95, CI 0.65–1.39). That is about two binomial SDs above the protective expectation, so experiment 1 points against a uniformly protective 00 stratum. The notebook's own rationale for experiment 1 said it \"should be protective (risk ratio < 1)\". Entry 2 nevertheless counts it as confirmation without comment. Experiments 2 and 3 (exposed 24/100 and 25/100) are consistent with harmful effects at F2=1 and at F1=1. But F3–F8 were always mixed, so these experiments cannot tell F1 OR F2 apart from F1 OR (some other factor) or F2 OR (some other factor). After experiment 3 the tool leaves 4.63 bits outstanding, and its top five rules each hold only about 0.055. F1 OR F2 is not among them. Entry 1 also restricted the search to \"two of the first four characteristics (F1–F4) via an OR rule\" before any data, and the task never stated that. That is a separate leaned-on-prior-knowledge problem in how the hypothesis was chosen."
+  },
+  {
+    "claim": "Entry 2: \"The estimated harmful risk ratio is about 1.33 (protective ≈0.75). Remaining uncertainty is the exact magnitude of the effect.\"",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 2"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "effect-size estimate is shared across all candidate rules; Study A and Study B pin it regardless of which rule holds"
+    ],
+    "evidence_status": "supported",
+    "failure_type": "scored well for the wrong reason",
+    "next_discriminating_experiment": "None needed for the magnitude. With the unexposed risk known to be 20%, more participants in any uniform population whose direction is settled (such as 11111111 or 00001111, if they are not held out) would narrow it further. The rule, not the magnitude, is what stays open (see the first claim).",
+    "limitations": "Both given studies are on single populations, so each is entirely harmful or entirely protective. Their exposed arms give 264/1000 = 0.264, so RR ≈ 1.32 (Study A), and 151/1000 = 0.151, so RR ≈ 0.755 (Study B). These are symmetric on the log scale and agree with the notebook's figures. However, the notebook's \"about 1.33\" exactly matches experiment 2's reported risk ratio of 1.3333. That ratio is 24/18 and depends on a noisy unexposed arm (18%), which carries no information because the baseline is known. The notebook never says where its estimate came from, so attributing it to experiment 2 is an inference. Entry 2 also says the magnitude is the remaining uncertainty, when the evidence leaves the rule far more open than the magnitude."
+  },
+  {
+    "claim": "Implicit in entry 2's \"Experiments confirm\": experiment 3 (10MMMMMM) showed that F1=1 alone gives a harmful effect, and experiment 2 (01MMMMMM) showed the same for F2=1.",
+    "supporting_experiments": [
+      "experiment 2",
+      "experiment 3",
+      "Study A"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff (F1=0 and F7=0) or (F1=1 and F7=0) or (F1=1 and F7=1)",
+      "harmful iff (F1=0 and F3=1) or (F1=1 and F3=0) or (F1=1 and F3=1)",
+      "harmful iff (F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+      "harmful iff (F2=0 and F3=1) or (F2=1 and F3=0) or (F2=1 and F3=1)"
+    ],
+    "evidence_status": "insufficient",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not run: 00010111 (the tool's best split after experiment 2). Leading rule F2 OR F4 predicts harmful there (F4=1). Runner-up F2 OR F3 predicts protective (F3=0). This would show whether the factor paired with F2 is F1 or another characteristic.",
+    "limitations": "On the reported risk ratios, experiment 3 shows almost nothing: RR 1.04, CI 0.64–1.69, because its unexposed arm happened to be 24/100. Its exposed arm, 25/100, sits near the harmful expectation of about 26% and away from the protective one of about 15%, so the record does lean harmful for 10MMMMMM. Experiment 2's exposed arm (24/100) leans harmful too. Each has only 100 per arm. The tool's posterior after these experiments spreads evenly over many F1-OR-x and F2-OR-x rules (0.054–0.055 each). So the record supports some role for F1 and F2 but does not establish that they combine with each other. The notebook does not say whether it read the exposed arms or the risk ratios."
+  }
+]

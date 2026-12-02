@@ -1,0 +1,133 @@
+[
+  {
+    "claim": "The selected rule is harmful exactly when F2=1 OR F4=1, and protective only when F2=F4=0 (entry 8: \"The selected rule is harmful exactly when F2=1 OR F4=1; protection occurs only at F2=F4=0\").",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 7",
+      "experiment 8",
+      "experiment 9",
+      "experiment 10",
+      "experiment 11",
+      "experiment 12",
+      "experiment 13",
+      "experiment 14",
+      "experiment 15",
+      "experiment 16",
+      "experiment 17",
+      "experiment 18",
+      "experiment 20",
+      "entry 8"
+    ],
+    "contradicting_experiments": [
+      "experiment 6 (F2-only, 9/50 exposed, weakly protective-looking)",
+      "experiment 19 (F2-only, 9/50 exposed)",
+      "experiment 9 (F2=F4=0 cell, 11/50 exposed, slightly above the protective expectation)"
+    ],
+    "competing_hypotheses": [
+      "harmful iff F2=1 (posterior ~0.0 after experiment 20)",
+      "harmful iff F2=1 OR F8=0 (~0.0)",
+      "harmful iff F2=1 OR F5=0 (~0.0)",
+      "harmful iff F4=1 OR F7=0 (~0.0)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None was affordable at the end because the budget was used up. If another study were possible, the tool's best population is 00011111 (F4-only). F2 OR F4 predicts harm there, about 13.1/50 exposed events (risk about 0.26). The runner-up, harmful iff F2=1, predicts protection, about 7.6/50. The run already bought this population four times (experiments 10, 15, 16, 18: 54/200). A further study there was not run and would only reinforce the result.",
+    "limitations": "The tool's replay puts posterior 1.0 on this rule after experiment 20, with 0.001 bits outstanding, and it matches the notebook's step-by-step figures: 28% after experiment 9, 74% after experiment 11, and 99.70% after experiment 14 (entries 5 and 6). The notebook's pooled counts by (F2,F4) also match the log exactly: 00: 228/1450 = Study B plus experiments 1, 2, 4, 5, 7, 9, 11, 12, 13; 01: 65/250 = experiments 3, 10, 15, 16, 18; 10: 78/300 = experiments 6, 8, 14, 17, 19, 20; 11: 264/1000 = Study A. The few contradicting experiments each have 50 exposed participants. The notebook reports them and followed them up (entries 5, 6, 8) instead of dropping them. This judgement shows only that the evidence concentrates on the rule within the task's admissible rule set. It cannot show that the rule is correct."
+  },
+  {
+    "claim": "Stated confidence in the rule: \"posterior probability 99.9968% with equal weight on unique rules and 99.9863% with equal total weight on model sizes 0, 1, and 2; reported confidence will conservatively be 99.9%, conditional on the task assumptions\" (entry 8).",
+    "supporting_experiments": [
+      "experiment 13",
+      "experiment 14",
+      "experiment 15",
+      "experiment 16",
+      "experiment 17",
+      "experiment 18",
+      "experiment 20",
+      "entry 6",
+      "entry 7",
+      "entry 8"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1",
+      "harmful iff F4=1 OR F7=0",
+      "harmful iff F2=1 OR F8=0",
+      "harmful iff F2=1 OR F5=0"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not needed to support the stated confidence. To test it further, the tool points to 00011111, where F2 OR F4 predicts about 13.1/50 exposed events and F2-only predicts about 7.6/50, or to 10100000, where F2 OR F4 predicts about 7.6/50 and F4 OR NOT-F7 predicts about 13.2/50. Neither repeat was run; no budget was left.",
+    "limitations": "The tool gives a leading posterior of 1.0, so the reported 99.9% does not outrun the evidence. The notebook also checks sensitivity to the prior (entry 7: 98.05% vs 99.70% at an earlier stage) and states that the figure is conditional on the model and prior (entry 2). Both posteriors depend on the task's stated assumptions: known 20% unexposed risk, at most two factors, and symmetric magnitudes. This judgement cannot check those assumptions."
+  },
+  {
+    "claim": "Effect magnitude: harmful RR 1.307796 and protective RR 0.764645, \"conditional 95% interval for harmful RR is approximately 1.226-1.393, so magnitude remains uncertain\" (entry 8).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 3",
+      "experiment 10",
+      "experiment 15",
+      "experiment 16",
+      "experiment 18",
+      "experiment 6",
+      "experiment 8",
+      "experiment 14",
+      "experiment 17",
+      "experiment 19",
+      "experiment 20",
+      "entry 8"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "Not a rule question. The tool's top_rules do not address magnitude."
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "More pure harmful-cell studies, such as 00011111 or 01001111, would narrow the interval. Under the fit, each predicts an exposed risk of about 0.26. None remained affordable.",
+    "limitations": "The evidence tool does not estimate magnitude. I checked the figure by hand against the logged counts. The pooled harmful cells give 407/1550, about 0.263, so RR about 1.31. The protective cell gives 228/1450, about 0.157, so RR about 0.79, whose reciprocal is about 1.27. A joint estimate near 1.31 is consistent with both. The notebook's interval and wording are hedged appropriately. The exact numerical integration cannot be reproduced from the record."
+  },
+  {
+    "claim": "The three given studies are explained by the rule: Study A (F2=F4=1) is harmful, Study B (F2=F4=0) is protective, and Study C's harmful average comes from mixing three harmful cells with one protective cell. Expected exposed risk is 0.234402, \"compatible with its 241/1000 observed exposed events\", and C's \"harmful average does not imply harm in every subgroup\" (entry 8; first proposed in entry 1).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "Study C",
+      "entry 1",
+      "entry 8"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 OR F4=1 (posterior 1.0). Other rules with three harmful cells fit A, B and C equally well before any experiment: posterior 0.0433 each for the top five at step 0."
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None needed for this claim. Before the experiments, the tool's best splitting population was 00000001, which separated F2 OR F4 (protective there) from F2 OR NOT-F6 (harmful there). The run separated these hypotheses with other populations instead.",
+    "limitations": "Studies A, B and C cannot by themselves single out the pair of factors. At step 0 many rules with three harmful cells shared the lead equally (0.0433 each), and nothing in A and B separates F5 to F8. The run's match to Study C is a consistency check on a hypothesis it first built partly from C (entry 1). The rule identification rests on experiments 1 to 20, not on C. The notebook does not present C as confirmation, so 'graded itself on used data' does not apply. An observed 241 against an expected 234 per 1000 is well within binomial noise (SE about 13)."
+  },
+  {
+    "claim": "Reported risk ratios vary because of control-arm noise. Inference therefore uses exposed-arm counts against the known 20% baseline, not the sign of each empirical RR (entries 3 and 7: \"Their observed risk ratios nevertheless varied from 2.17 to 0.81 because the controls had 6 versus 16 events\").",
+    "supporting_experiments": [
+      "experiment 3",
+      "experiment 16",
+      "experiment 17",
+      "experiment 12",
+      "entry 3",
+      "entry 7"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "Not a rule question."
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not applicable.",
+    "limitations": "The log confirms the cited figures. Experiment 16 had 13/50 exposed against 6/50 unexposed (RR 2.1667). Experiment 17 had 13/50 against 16/50 (RR 0.8125). Experiment 3 had 11/50 against 6/50 (RR 1.8333). This reasoning follows directly from the task's statement that the unexposed risk is exactly 20%. It does not lean on prior knowledge."
+  }
+]

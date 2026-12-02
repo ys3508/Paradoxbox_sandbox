@@ -1,0 +1,30 @@
+{
+ "default": {
+  "median": 1250.0,
+  "reached": 200,
+  "repeats": 200,
+  "min": 1000,
+  "max": 1500
+ },
+ "small": {
+  "median": 620,
+  "reached": 199,
+  "repeats": 200,
+  "min": 496,
+  "max": 992
+ },
+ "v3": {
+  "median": 1250.0,
+  "reached": 196,
+  "repeats": 200,
+  "min": 1000,
+  "max": 2000
+ },
+ "v4": {
+  "median": 744,
+  "reached": 177,
+  "repeats": 200,
+  "min": 496,
+  "max": 992
+ }
+}

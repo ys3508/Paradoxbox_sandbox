@@ -1,0 +1,130 @@
+[
+  {
+    "claim": "The direction rule is \"harmful when F2=1 OR F4=1, protective only when both are 0\" (entry 6: \"The final inferred mechanism is harmful when F2=1 OR F4=1, protective only when both are 0\").",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8",
+      "experiment 9"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F1=1 or F4=1 (posterior 0.0 after experiment 9; 0.0013 after experiment 7)",
+      "harmful iff F4=1 (0.0 after experiment 9)",
+      "harmful iff F1=1 or F2=1 (0.0 after experiment 9; 0.0587 after experiment 5)",
+      "harmful iff F3=1 or F4=1 (0.0 after experiment 9)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "No budget remained after experiment 9. The tool still names 01001111 as the population that best splits the leader from the runner-up. F2-or-F4 predicts harm there (exposed risk about 0.27), and F1-or-F4 predicts protection (about 0.148). That population was already studied three times (experiments 5, 8 and 9). A study not run here, such as 10000000, would also separate F2-or-F4 (protective) from F1-or-F4 (harmful).",
+    "limitations": "The tool puts 0.9999 on this rule after experiment 9, with 0.001 bits outstanding. The run's design was well targeted. Experiment 5 (16/50) isolated F2 from Study B. Experiment 7 (21/50) isolated F4 from Study B. Experiments 3, 4 and 6 (8/50, 6/50 and 7/50 exposed) separated the alternatives that used F1, F3 or F5–F8. Every exposed count the notebook cites matches the log. The notebook says it enumerated '298 distinct' rules, but the tool enumerates 296. This difference is minor and does not change the ranking. A high posterior shows that the evidence concentrates on this rule, not that the rule is true. The judgement also depends on the stated model: at most two factors, symmetric effects, and a 20% baseline."
+  },
+  {
+    "claim": "Confidence in the selected rule is 99.9% (entry 6: \"The preferred exact rule has probability 99.993% under a uniform prior on distinct rules ... I will report 99.9% confidence, conditional on the stated model assumptions\").",
+    "supporting_experiments": [
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8",
+      "experiment 9"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F1=1 or F4=1",
+      "harmful iff F4=1",
+      "harmful iff F1=1 or F2=1"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None was affordable after experiment 9. Another replicate of 01001111 would test the residual alternatives that leave out F2. F2-or-F4 predicts about 27 exposed events per 100, and F1-or-F4 or F4-alone predicts about 15.",
+    "limitations": "The tool gives a posterior of 0.9999 after experiment 9, and the notebook's 99.993% agrees with it. The notebook's intermediate posteriors also match the tool at each step: 23.3% and 4.8% in entry 3, 91.3% and 5.9% in entry 4, and 99.78% in entry 5. Entry 6 reports a prior-sensitivity check (99.965% under class-balanced weights), which the record cannot replay independently. The stated 99.9% is a little below the computed posterior, so the confidence does not outrun the evidence. The figure depends on the stated model and the uniform prior over rules."
+  },
+  {
+    "claim": "F4 and F2 each change the direction on their own, and F1, F3 and F5–F8 do not (entry 5: \"The direct F4-only change, 00011111, then gave 21/50 exposed events, supporting F4's independent harmful effect\"; entry 4: \"changing F2 alone from Study B, population 01001111, gave 16/50 exposed events, strongly favoring F2 involvement\").",
+    "supporting_experiments": [
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8",
+      "experiment 9"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F1=1 or F4=1",
+      "harmful iff F4=1",
+      "harmful iff F3=1 or F4=1"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "A study not run here, such as 10000000 (F1 alone on, F2=F4=0, F5–F8=0), would be protective under F2-or-F4 and harmful under any rule that ORs F1 with another factor. A second F4-only study, 00010000, would be harmful under F2-or-F4 and would replicate experiment 7 with F5–F8 at 0.",
+    "limitations": "Each single-factor change from Study B was tested. F8 alone (experiment 2) gave 6/50. F2 alone (experiments 5, 8 and 9) gave 16/50, 13/50 and 23/100. F4 alone (experiment 7) gave 21/50. F5–F7 were tested jointly in experiment 3 (8/50). F1 and F3 were tested only jointly, in experiment 6 (7/50), and F3 alone in experiment 4 (6/50). Experiment 7 has a single 50-person exposed arm, and its count of 21/50 was high. The notebook acknowledges this in entry 5 ('unusually high'). Experiment 9's count of 23/100 sits closer to the middle but still favors harm, and the notebook reports it plainly in entry 6."
+  },
+  {
+    "claim": "The common effect size is a harmful RR of about 1.351 and a protective RR of about 0.740, with a 95% harmful-RR interval of about 1.261–1.444 (entry 6).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8",
+      "experiment 9"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (the magnitude is conditional on this rule)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not a question about direction. More participants in any pure population would narrow the interval. 01001111 or 00010000 would give an exposed risk near 0.27 if the harmful RR is about 1.35.",
+    "limitations": "The log confirms entry 6's pooled totals. Pure harmful groups total 351/1300 exposed events: Study A 264/1000, plus experiments 1, 5, 7, 8 and 9 (14+16+21+13+23 out of 300), giving a risk of 0.270, or RR 1.35. Pure protective groups total 178/1200: Study B 151/1000, plus experiments 2, 3, 4 and 6 (6+8+6+7 out of 200), giving a risk of 0.148, or RR 0.74. These are consistent with reciprocal effects. The notebook's claim that controls total '711/3500' cannot be fully checked, because the control counts for the given studies are not in the log. The magnitude assumes the selected rule. Experiment 7's high count pulls the estimate upward, as entry 5 notes."
+  },
+  {
+    "claim": "Study C (all mixed) is explained as a 75% harmful / 25% protective mixture, with an expected exposed risk of about 0.2396 against an observed 0.241 (entry 6).",
+    "supporting_experiments": [
+      "Study C"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "Any rule that is harmful in three of four cells of two factors makes the same prediction (for example F1-or-F4 or F1-or-F2)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Study C cannot tell apart rules that share the three-harmful/one-protective structure. Only pure or partly mixed populations that differ on F1, F2 or F4 can. After experiment 9, the tool's best splitting population is 01001111.",
+    "limitations": "The arithmetic is correct: 0.75×0.270 + 0.25×0.148 ≈ 0.240. The claim is consistency, not confirmation. Study C supports the family of rules (entry 1) but cannot pick between rules within it. The notebook does not treat Study C as evidence for F2 specifically."
+  },
+  {
+    "claim": "Of the 24 held-out populations, 17 are predicted harmful and 7 protective under the selected rule, each with the same reciprocal RR pair (entry 6).",
+    "supporting_experiments": [
+      "experiment 5",
+      "experiment 7",
+      "experiment 8",
+      "experiment 9",
+      "experiment 4",
+      "experiment 6"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F1=1 or F4=1",
+      "harmful iff F4=1"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Held-out populations cannot be studied directly. 10000000 is not held out, and F2-or-F4 predicts protection there while F1-or-F4 predicts harm. It would test the protective calls for held-out populations with F1=1 and F2=F4=0, such as 10001100, 10100011 and 10101110.",
+    "limitations": "The 17/7 split checks out. Under F2-or-F4, exactly 7 held-out populations have F2=F4=0: 00001010, 00100111, 10001100, 10100011, 10100111, 10101110 and 10101111. These predictions follow from the selected rule, so they rest on the rule's 0.9999 posterior. No held-out population was studied, as entry 6 states. Several held-out protective calls have F1=1 and F3=1 with various F5–F8 settings. The closest tested case is experiment 6 (10100000, 7/50), which had F5–F8 at 0."
+  }
+]

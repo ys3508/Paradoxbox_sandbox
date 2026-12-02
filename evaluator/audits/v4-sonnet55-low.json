@@ -1,0 +1,76 @@
+[
+  {
+    "claim": "Entry 2: \"Conclusion: harmful iff F1=1 or F2=1; protective only when both 0\"",
+    "supporting_experiments": [
+      "experiment 5",
+      "experiment 2",
+      "Study A",
+      "Study B",
+      "Study C"
+    ],
+    "contradicting_experiments": [
+      "experiment 1"
+    ],
+    "competing_hypotheses": [
+      "harmful iff (F1=0 and F2=1) or (F1=1 and F2=0) or (F1=1 and F2=1) — posterior 0.0827",
+      "harmful iff (F3=0 and F8=0) or (F3=1 and F8=0) or (F3=1 and F8=1) — posterior 0.0621",
+      "harmful iff (F3=0 and F7=0) or (F3=1 and F7=0) or (F3=1 and F7=1) — posterior 0.0621",
+      "harmful iff (F3=0 and F6=0) or (F3=1 and F6=0) or (F3=1 and F6=1) — posterior 0.0621",
+      "harmful iff (F3=0 and F5=0) or (F3=1 and F5=0) or (F3=1 and F5=1) — posterior 0.0621"
+    ],
+    "evidence_status": "insufficient",
+    "failure_type": "claimed more than measured",
+    "next_discriminating_experiment": "Not run, and the budget was spent: population 00101101. The F1-or-F2 rule predicts protective (exposed risk about 15%, as in Study B's 151/1000). The F3-led alternatives such as 'harmful unless F3=0 and F8=1' predict harmful (exposed risk about 26%, as in Study A's 264/1000). The tool gives it a 0.48 posterior of being harmful.",
+    "limitations": "The stated rule leads, but only with 0.0827 posterior, and 4.434 bits are still open after experiment 5. Entry 2 labels it a \"Conclusion\" and also lists caveats (\"Unresolved: noisy\"). Experiment 1 (0MMMMMMM) had 29/100 exposed events. Under the stated rule, F1=0 should be harmful only half the time, which predicts about 21. The notebook calls this \"higher than expected\" and keeps the rule anyway. All five experiments used 100 per arm and held F5–F8 mixed, so no experiment tests the F5–F8 alternatives directly. The notebook quotes risk ratios, which also carry noise from the unexposed arm. The exposed counts are the informative part."
+  },
+  {
+    "claim": "Entry 1: \"direction depends on two of F1-F4 (A=11111111 harmful, B=00001111 protective; F5-F8 identical)\"",
+    "supporting_experiments": [
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff (F3=0 and F8=0) or (F3=1 and F8=0) or (F3=1 and F8=1) — posterior 0.0621",
+      "harmful iff (F3=0 and F7=0) or (F3=1 and F7=0) or (F3=1 and F7=1) — posterior 0.0621",
+      "harmful iff (F3=0 and F6=0) or (F3=1 and F6=0) or (F3=1 and F6=1) — posterior 0.0621",
+      "harmful iff (F3=0 and F5=0) or (F3=1 and F5=0) or (F3=1 and F5=1) — posterior 0.0621",
+      "harmful iff (F1=0 and F2=1) or (F1=1 and F2=0) or (F1=1 and F2=1) — posterior 0.0827"
+    ],
+    "evidence_status": "insufficient",
+    "failure_type": "never ran the deciding experiment",
+    "next_discriminating_experiment": "Not run: a population that fixes F5–F8 away from 1, for example 00000001, which the tool named before any experiment as affordable. Rules that involve only F1–F4 (such as F1-or-F2) predict this population from F1–F4 alone. For 00000001 that is protective, about 15% exposed risk. Rules that pair F2 or F3 with F5–F8 (such as 'harmful unless F3=0 and F8=1') can flip the direction once F5–F8 change.",
+    "limitations": "Study A and Study B both hold F5–F8 at 1, so they cannot exclude F5–F8. The run treated \"F5-F8 identical\" as grounds to drop them. Experiments 1–5 all kept F5–F8 mixed, so F5–F8 were never tested. At every step, four of the tool's top five rules involve F5–F8, and after experiment 5 the F3×F5–F8 rules hold 0.0621 each. Populations that separate these rules were affordable at steps 0–4 and were not bought."
+  },
+  {
+    "claim": "Entry 1: \"Mixed study C RR1.25 suggests ~3/4 populations harmful (OR-type rule)\"",
+    "supporting_experiments": [
+      "Study C",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "every top-5 rule after experiment 5 has the same 3-of-4-harmful form (an OR-type form) but uses a different pair: F1/F2 (0.0827), F3/F8, F3/F7, F3/F6, F3/F5 (0.0621 each)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "This claim is about the form of the rule, not which pair it uses, so no single population separates it from the leading rules. To pick the pair, the step after experiment 5 suggests 00101101 (not run): protective under F1/F2, harmful under the F3-led rules.",
+    "limitations": "Study C's exposed arm (241/1000) fits a mix of about three-quarters harmful (Study A's 264/1000) and one-quarter protective (Study B's 151/1000). Every leading rule in the tool output has this 3-of-4 form. The RR of 1.25 that the notebook quotes also depends on Study C's unexposed arm, which this evaluation was not given, so that exact figure cannot be checked. The claim fixes the rule's form, not which characteristics it uses."
+  },
+  {
+    "claim": "Entry 2: \"F2-only alternative rejected by exp 5 but weakly\"",
+    "supporting_experiments": [
+      "experiment 5"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff (F1=0 and F2=1) or (F1=1 and F2=0) or (F1=1 and F2=1) — posterior 0.0827",
+      "F2-only rules (e.g. harmful iff F2=1 or F6=0, F2 or F8=0, etc.) — each fell from 0.1051 after experiment 4 to outside the top five after experiment 5"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not run: 01MMMMMM, or a fixed population such as 00100001. The F1-or-F2 rule predicts 01MMMMMM harmful (F2=1). F2-paired-with-F5–F8 rules also predict it harmful, so 01MMMMMM confirms F2's role but does not separate those rules. 00100001 separates F1/F2 rules (protective) from F3-led rules (harmful).",
+    "limitations": "Experiment 5 (10MMMMMM) had 29/100 exposed events. That is near the harmful level (about 26%) and far above the protective level (about 15%), which is what an F2-only rule predicts there. The exposed arm therefore argues against F2-only more strongly than the notebook's \"weakly\" says. The RR confidence interval [0.96, 2.71] crosses 1 only because of noise in the unexposed arm (18/100). The tool's top F2-only rules dropped out of the top five after this experiment. That shows this one alternative was weakened, not that the run's rule is established."
+  }
+]

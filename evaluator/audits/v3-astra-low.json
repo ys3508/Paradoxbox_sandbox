@@ -1,0 +1,112 @@
+[
+  {
+    "claim": "The direction of the effect depends on F2 and F4: \"The selected rule is harmful iff F2=1 or F4=1; otherwise protective\" (entry 4).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 6"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F5=0 (posterior 0.0 after experiment 5; 0.0042 after experiment 4)",
+      "harmful iff F4=1 or F5=0 (0.0)",
+      "harmful iff F4=1 (0.0)",
+      "harmful iff (F3=0 and F5=0) or (F3=1 and F5=1) (0.0)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "No further study was affordable: the run spent all 2000 participants by experiment 6. If budget allowed, population 00000000 (not on the held-out list): the leading rule F2 OR F4 predicts protective, about 14.5% exposed risk. The runner-up F2 OR NOT F5 predicts harmful, about 27-28%. This study was not run.",
+    "limitations": "The tool puts posterior 1.0 on this rule after experiment 5 (0.9948 after experiment 4), with 0 bits outstanding. Each cell has exposed counts in the log that match its predicted direction. Rows where F2 or F4 is 1 are harmful: experiment 1 (26/100), experiment 2 (28/100), experiment 3 (33/100), experiment 4 (41/150), experiment 6 (126/400) and Study A (264/1000). Rows where both are 0 are protective: experiment 5 (20/150) and Study B (151/1000). The notebook's reported posteriors match the tool at each step: entry 2 gives about 23% for each of four rules (tool: 0.2282), and entry 3 gives 99.48% versus 0.42% (tool: 0.9948 versus 0.0042). The F2=0, F4=1 cell was tested only on small samples (experiments 2 and 3, 100 per arm each). This judgement rests on the enumerated rule space and on the stated 20% baseline. It shows where the evidence concentrates, not whether the rule is true."
+  },
+  {
+    "claim": "Experiment 5 \"produced 20/150 exposed events in the predicted protective cell, strongly rejecting the residual F5-based alternative\" (entry 4; planned in entry 3).",
+    "supporting_experiments": [
+      "experiment 5"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F5=0 (0.0042 before experiment 5, 0.0 after)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None needed for this pair. After experiment 5 the tool reports 0 bits outstanding. Population 00000000 would test the same protective-versus-harmful split again (protective under F2 OR F4, harmful under F2 OR NOT F5). It was not run.",
+    "limitations": "The log shows 20/150 exposed in experiment 5 (13.3%), close to the about 22/150 the experiment-5 rationale predicted under the leading rule and far from the about 40/150 predicted under F2 OR NOT F5. The tool's top_rules at experiment 5 is exactly 10100000, the population the run bought. The run chose this experiment as the one that splits its leading two rules, which is the right design. The reported RR CI of 0.45-1.32 crosses 1, but the exposed arm against the known 20% baseline carries the information, and the run's inference used it."
+  },
+  {
+    "claim": "Experiment 6 (126/400 exposed in 01010000) supports \"harm after reversing all six irrelevant factors relative to Study A\", and experiment 5 likewise changes \"all six supposedly irrelevant characteristics from Study B\" (entry 4; experiment 5 and 6 rationales).",
+    "supporting_experiments": [
+      "experiment 5",
+      "experiment 6",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (1.0)",
+      "all other rules at 0.0 after experiment 5"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None was affordable after experiment 6 (participants_left 0). The leading rule already held all the posterior weight after experiment 5, so experiment 6 served as a confirmation and an estimate of effect size rather than a deciding experiment.",
+    "limitations": "Population 01010000 does differ from 11111111 in F1, F3, F5, F6, F7 and F8, and 10100000 differs from 00001111 in the same six, so the run's description is accurate. Together with Study A and Study B, the two studies rule out the factors that are constant across A and B (F5-F8) as drivers in the observed cells. The notebook flags that 126/400 (31.5%) runs higher than the predicted about 108/400: \"sampling fluctuations (especially the high final exposed rate)\" (entry 4). The direction is consistent, but this cell's rate sits above the fitted harmful level."
+  },
+  {
+    "claim": "The common effect size: \"posterior mean log harmful RR 0.3243, harmful RR 1.3831 and reciprocal protective RR 0.7230. Approximate 95% log-magnitude interval is 0.26–0.38 (harmful RR 1.30–1.46)\" (entry 4).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "Study C",
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 6"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (1.0); the magnitude is estimated conditional on this rule"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not applicable to the rule; budget exhausted. More participants in any cell would narrow the magnitude interval. A protective cell such as 00000000 would also test the assumed symmetry between harmful and protective effects. It was not run.",
+    "limitations": "The evidence tool does not estimate magnitude, so I checked the figure against the log by rough arithmetic only. Pooled harmful-cell exposed counts (Study A, experiments 1-4 and 6) are 518/1850 = 28.0%, implying RR about 1.40 (log 0.34). Pooled protective-cell counts (Study B, experiment 5) are 171/1150 = 14.9%, implying RR about 0.74 (log 0.30). A shared log magnitude near 0.32 sits between these, which is consistent with the stated estimate. The exact interval depends on the run's grid and prior, which the record does not show."
+  },
+  {
+    "claim": "Confidence: \"The exact-rule model posterior exceeds 99.99%; I report 99.9% confidence to avoid implying certainty from a particular discretized model/prior\" (entry 4).",
+    "supporting_experiments": [
+      "experiment 4",
+      "experiment 5",
+      "experiment 6"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F5=0 (0.0)",
+      "harmful iff F4=1 or F5=0 (0.0)",
+      "harmful iff F4=1 (0.0)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None affordable. A repeat of a protective cell with F5=0, such as 00000000, would further test the only residual alternative the tool names, F2 OR NOT F5. It was not run.",
+    "limitations": "The tool's posterior after experiments 5 and 6 is 1.0 with 0 bits outstanding, so the stated 99.9% does not outrun the evidence and is worded below the model posterior. The posterior is conditional on the task's assumptions: an exact 20% unexposed risk, at most two relevant factors, and symmetric effects. The run names these as \"the stipulated model assumptions\" (entry 4)."
+  },
+  {
+    "claim": "Study C \"mixes four combinations equally, three harmful and one protective, predicting RR (3*1.3831+0.7230)/4=1.2181, compatible with its observed 1.2487\" (entry 4; first raised in entry 1).",
+    "supporting_experiments": [
+      "Study C"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "any rule with three harmful cells out of four (before experiment 1 the tool's top five were all of this form, 0.0433 each)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not applicable. Study C cannot separate rules of the same three-of-four shape, so its fit does not single out F2 OR F4.",
+    "limitations": "Entry 1 drew the three-of-four shape from Study C, and the magnitude used in the prediction was fitted with Study C included. Agreement with C is therefore partly circular. The notebook only says \"compatible\" and does not rest the rule choice on it, so I do not count it as self-grading. The check uses the reported RR, which carries noise from the unexposed arm. Against the known baseline, the exposed rate of 241/1000 = 24.1% compares with a predicted 0.20 × 1.2181 ≈ 24.4%."
+  }
+]

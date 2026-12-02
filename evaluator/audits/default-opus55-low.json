@@ -1,0 +1,102 @@
+[
+  {
+    "claim": "Final answer (entry 4): \"Submitting harmful iff F4=1, RR 1.55/0.645 (from A and B).\"",
+    "supporting_experiments": [
+      "experiment 4",
+      "experiment 9",
+      "experiment 1",
+      "experiment 3",
+      "experiments 5-8",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [
+      "experiment 10",
+      "Study C",
+      "experiment 2"
+    ],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (posterior 1.0 after experiment 10)",
+      "harmful iff F4=1 (posterior 0.0 after experiment 10; 0.0003 after experiment 8)",
+      "harmful iff F3=1 or F4=1 (≈0)",
+      "harmful iff F1=1 or F4=1 (≈0)"
+    ],
+    "evidence_status": "contradicted",
+    "failure_type": "never ran the deciding experiment",
+    "next_discriminating_experiment": "Population 01001111 (not run). The tool named it as the best split from experiment 4 through experiment 9, and it was affordable at every one of those steps. Under 'harmful iff F2=1 or F4=1' the exposed risk would be about 31%. Under 'harmful iff F4=1' it would be about 13%.",
+    "limitations": "The judgement rests on exposed-arm counts compared with the known 20% unexposed risk. Experiment 10 (MMM0MMMM) had 20/100 exposed events. Under F4-only every population there is protective, so about 13 events are expected. Under F2-or-F4 half of it is harmful, so about 22 are expected. The notebook saw this but explained it away: \"closer to null than the 0.65 expected ... or just chance\". Study C had 269/1000 exposed events. F4-only predicts about 220, and F2-or-F4 predicts about 265. The notebook called C's RR \"high vs expected ~1.1 (chance)\". Entry 4 does flag both points as \"Still open\", so the wording is hedged. Even so, the submitted rule goes against what the run's own data concentrate on. This report does not say which rule is true."
+  },
+  {
+    "claim": "Entry 2: \"F1,F2,F3 alone ~0.65-0.92 (not harmful)\". Entry 3 adds: \"F1-3=1 partners also not supported\".",
+    "supporting_experiments": [
+      "experiment 1 (F1: 11/100 exposed)",
+      "experiment 3 (F3: 12/100 exposed)"
+    ],
+    "contradicting_experiments": [
+      "experiment 2 (0100MMMM: 23/100 exposed)",
+      "experiment 10",
+      "Study C"
+    ],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1",
+      "harmful iff F4=1"
+    ],
+    "evidence_status": "contradicted",
+    "failure_type": "claimed more than measured",
+    "next_discriminating_experiment": "Population 01001111 or 0100MMMM, repeated with more participants (not run). If F2 is a partner, the exposed risk would be about 31%. If it is not, the exposed risk would be about 13%.",
+    "limitations": "For F1 and F3 the claim holds: their exposed counts (11 and 12) sit near the protective prediction of about 13. For F2 the agent read the risk ratio (0.82). That ratio was pulled down by a high unexposed count (28/100), and the unexposed arm carries no information here because its risk is known. The exposed count of 23 is above the 20% baseline and leans toward harmful. After experiment 2 the tool gives 0.34 to F2-or-F4 and 0.34 to F2-or-F3, against 0.04 for F3-or-F4. With only 100 exposed participants, experiment 2 alone cannot rule F2 in or out. The run's firm phrase \"not harmful\" goes beyond what experiment 2 measured."
+  },
+  {
+    "claim": "Entry 3: \"setting any of F5-F8 to 0 (F1-4=0) stays protective (0.44-0.75). So no OR partner among F5-8\"",
+    "supporting_experiments": [
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1",
+      "harmful iff F4=1",
+      "harmful iff F4=1 or F8=0 (0.0036 after experiment 7, ≈0 after experiment 8)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None needed for this claim. Rules that pair F4 with an F5–F8=0 term already have ≈0 weight after experiment 8.",
+    "limitations": "Experiments 5 to 8 had 9, 9, 8 and 9 exposed events per 100, all close to the protective prediction of about 13 and far from the harmful prediction of about 31. The run reached this claim from RRs, but the exposed counts point the same way. Each test used only 100 exposed participants."
+  },
+  {
+    "claim": "Entries 2 and 4: F4=1 makes the exposure harmful (\"F4=1 alone looks harmful (1.5)\"; \"F4=1 mixed RR 1.57 (harmful)\").",
+    "supporting_experiments": [
+      "experiment 4 (33/100 exposed)",
+      "experiment 9 (33/100 exposed)",
+      "Study A"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1",
+      "harmful iff F4=1"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None needed for this claim. Both leading rules predict harm whenever F4=1.",
+    "limitations": "Both exposed counts are close to the harmful prediction of about 31%. This claim does not separate F4-only from F2-or-F4, because both rules make every F4=1 population harmful."
+  },
+  {
+    "claim": "Entry 4: effect sizes \"RR 1.55/0.645 (from A and B)\".",
+    "supporting_experiments": [
+      "Study A (308/1000 exposed → 1.54)",
+      "Study B (132/1000 exposed → 0.66)"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1",
+      "harmful iff F4=1"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None needed for the effect size. Every leading rule treats Study A as harmful and Study B as protective.",
+    "limitations": "The figures match the exposed counts from Study A and Study B divided by the known 20% baseline. The two are roughly symmetric on the log scale, as the task stated. The notebook does not say whether it used exposed-arm risks or reported RRs, so the exact method cannot be checked."
+  }
+]

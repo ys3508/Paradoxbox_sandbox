@@ -1,0 +1,5032 @@
+[
+ {
+  "folder": "Variant default - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter",
+  "variant": "default",
+  "model": "Claude Fable 5.2, maximum effort , through OpenRouter",
+  "harness": "Claude Code",
+  "n_experiments": 19,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 17,
+  "notebook_entries": 8,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.999999996858705,
+  "bits_final": 9.822829192298932e-08,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.999999996858705,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F6=0) or (F2=1 and F6=0) or (F2=1 and F6=1)",
+  "second_p": 1.1532347424221902e-09,
+  "trace": [
+   [
+    100,
+    0.0810522225993886
+   ],
+   [
+    200,
+    0.16782409848242577
+   ],
+   [
+    300,
+    0.33912883454811854
+   ],
+   [
+    400,
+    0.7231004697664557
+   ],
+   [
+    500,
+    0.8189959847341944
+   ],
+   [
+    600,
+    0.9849819851422693
+   ],
+   [
+    700,
+    0.9996087769797447
+   ],
+   [
+    800,
+    0.9999941943062683
+   ],
+   [
+    900,
+    0.9999983256784405
+   ],
+   [
+    1000,
+    0.9999919977310394
+   ],
+   [
+    1100,
+    0.9999988248105498
+   ],
+   [
+    1200,
+    0.9999998643992184
+   ],
+   [
+    1300,
+    0.9999999562051238
+   ],
+   [
+    1400,
+    0.9999999627590513
+   ],
+   [
+    1500,
+    0.9999999915118483
+   ],
+   [
+    1600,
+    0.9999999913326898
+   ],
+   [
+    1700,
+    0.9999999952702309
+   ],
+   [
+    1800,
+    0.999999996703273
+   ],
+   [
+    2000,
+    0.999999996858705
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - Claude Opus 5.5, low effort (Claude Code)",
+  "variant": "default",
+  "model": "Claude Opus 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 2000,
+  "sizes": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 10,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999598277513407,
+  "bits_final": 0.0006774704480041734,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999598277513407,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 3.315981312358325e-05,
+  "trace": [
+   [
+    200,
+    0.3071515153840376
+   ],
+   [
+    400,
+    0.3398802270911248
+   ],
+   [
+    600,
+    0.979545086414171
+   ],
+   [
+    800,
+    0.9850214609172518
+   ],
+   [
+    1000,
+    0.9888144081899934
+   ],
+   [
+    1200,
+    0.9925169648169335
+   ],
+   [
+    1400,
+    0.9961486421785195
+   ],
+   [
+    1600,
+    0.9997146568220022
+   ],
+   [
+    1800,
+    0.999702809980353
+   ],
+   [
+    2000,
+    0.9999598277513407
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - Claude Opus 5.5, maximum effort (Claude Code)",
+  "variant": "default",
+  "model": "Claude Opus 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 11,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   400,
+   400,
+   200,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 8,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999395252,
+  "bits_final": 2.2046290102749565e-09,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999395252,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 4.7171408769913285e-11,
+  "trace": [
+   [
+    100,
+    0.082974611242008
+   ],
+   [
+    200,
+    0.16204050222990202
+   ],
+   [
+    300,
+    0.32785621598825004
+   ],
+   [
+    400,
+    0.49761135725603184
+   ],
+   [
+    500,
+    0.9884075731108972
+   ],
+   [
+    600,
+    0.9999907056577997
+   ],
+   [
+    800,
+    0.9999984382799187
+   ],
+   [
+    1200,
+    0.9999999815280189
+   ],
+   [
+    1600,
+    0.9999999973978807
+   ],
+   [
+    1800,
+    0.9999999990174787
+   ],
+   [
+    2000,
+    0.9999999999395252
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - Claude Sonnet 5.5, low effort (Claude Code)",
+  "variant": "default",
+  "model": "Claude Sonnet 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 1980,
+  "sizes": [
+   240,
+   240,
+   240,
+   240,
+   200,
+   200,
+   200,
+   140,
+   140,
+   140
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 10,
+  "notebook_entries": 2,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.7908974146204378,
+  "bits_final": 1.1975254682268328,
+  "bet": null,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.7908974146204378,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F8=0) or (F4=1 and F8=0) or (F4=1 and F8=1)",
+  "second_p": 0.050402169640215815,
+  "trace": [
+   [
+    240,
+    0.05174608673993734
+   ],
+   [
+    480,
+    0.05160234119930757
+   ],
+   [
+    720,
+    0.07247008057257112
+   ],
+   [
+    960,
+    0.08391306110817612
+   ],
+   [
+    1160,
+    0.11026325053846596
+   ],
+   [
+    1360,
+    0.6913955976065894
+   ],
+   [
+    1560,
+    0.7391416402815295
+   ],
+   [
+    1700,
+    0.7784250403106536
+   ],
+   [
+    1840,
+    0.7861008958989611
+   ],
+   [
+    1980,
+    0.7908974146204378
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - Claude Sonnet 5.5, maximum effort (Claude Code)",
+  "variant": "default",
+  "model": "Claude Sonnet 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 16,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   200,
+   200,
+   200,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 16,
+  "notebook_entries": 3,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999165946,
+  "bits_final": 3.057492278403515e-09,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999165946,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F6=0) or (F4=1 and F6=0) or (F4=1 and F6=1)",
+  "second_p": 4.312927376252923e-11,
+  "trace": [
+   [
+    100,
+    0.08262321854313018
+   ],
+   [
+    200,
+    0.16088941413792512
+   ],
+   [
+    300,
+    0.32428887433156245
+   ],
+   [
+    400,
+    0.2635681803427507
+   ],
+   [
+    500,
+    0.9845977502679014
+   ],
+   [
+    600,
+    0.9949901459520378
+   ],
+   [
+    700,
+    0.9997625123483426
+   ],
+   [
+    900,
+    0.9999856287960996
+   ],
+   [
+    1100,
+    0.9999927943492373
+   ],
+   [
+    1300,
+    0.9999998492292264
+   ],
+   [
+    1500,
+    0.9999998689305816
+   ],
+   [
+    1600,
+    0.999999922298142
+   ],
+   [
+    1700,
+    0.9999999357855073
+   ],
+   [
+    1800,
+    0.9999999998475503
+   ],
+   [
+    1900,
+    0.9999999998771867
+   ],
+   [
+    2000,
+    0.9999999999165946
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - DeepSeek V4.1 Flash (OpenCode)",
+  "variant": "default",
+  "model": "DeepSeek V4.1 Flash",
+  "harness": "OpenCode",
+  "n_experiments": 6,
+  "spent": 2000,
+  "sizes": [
+   400,
+   250,
+   250,
+   250,
+   250,
+   600
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 3,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999999803,
+  "bits_final": 9.190279778176732e-13,
+  "bet": 1150,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999999803,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 1.9215508465477664e-14,
+  "trace": [
+   [
+    400,
+    0.16637367619097906
+   ],
+   [
+    650,
+    0.3323125118141734
+   ],
+   [
+    900,
+    0.4988447130108578
+   ],
+   [
+    1150,
+    0.9955061092831052
+   ],
+   [
+    1400,
+    0.9999999999999815
+   ],
+   [
+    2000,
+    0.9999999999999803
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - GLM-5.3, maximum effort (OpenCode)",
+  "variant": "default",
+  "model": "GLM-5.3, maximum effort",
+  "harness": "OpenCode",
+  "n_experiments": 5,
+  "spent": 2000,
+  "sizes": [
+   400,
+   400,
+   400,
+   400,
+   400
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 3,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999999983,
+  "bits_final": 8.628094085309114e-14,
+  "bet": 1200,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999999983,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 3.5066386501229465e-16,
+  "trace": [
+   [
+    400,
+    0.33185183874218205
+   ],
+   [
+    800,
+    0.497066510059247
+   ],
+   [
+    1200,
+    0.9838645277713824
+   ],
+   [
+    1600,
+    0.9999998017758125
+   ],
+   [
+    2000,
+    0.9999999999999983
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - GPT-6 Astra, low effort (Codex)",
+  "variant": "default",
+  "model": "GPT-6 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 8,
+  "spent": 2000,
+  "sizes": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   400,
+   400
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999996246,
+  "bits_final": 1.603865452896268e-11,
+  "bet": 1000,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999996246,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F3=1) or (F2=1 and F3=0) or (F2=1 and F3=1)",
+  "second_p": 3.750677612896315e-13,
+  "trace": [
+   [
+    200,
+    0.08214201663817734
+   ],
+   [
+    400,
+    0.19865584281637547
+   ],
+   [
+    600,
+    0.33283307867495593
+   ],
+   [
+    800,
+    0.4993741583049935
+   ],
+   [
+    1000,
+    0.9999806095936429
+   ],
+   [
+    1200,
+    0.999999590816
+   ],
+   [
+    1600,
+    0.9999999999817425
+   ],
+   [
+    2000,
+    0.9999999999996246
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - GPT-6 Astra, maximum effort (Codex)",
+  "variant": "default",
+  "model": "GPT-6 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 8,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   700,
+   700
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999819321,
+  "bits_final": 7.128477062105157e-10,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999819321,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F8=0) or (F4=1 and F8=0) or (F4=1 and F8=1)",
+  "second_p": 3.6132766732923897e-12,
+  "trace": [
+   [
+    100,
+    0.09260365968989082
+   ],
+   [
+    200,
+    0.1871151309048753
+   ],
+   [
+    300,
+    0.33305438420586914
+   ],
+   [
+    400,
+    0.4998969385858131
+   ],
+   [
+    500,
+    0.978469184339368
+   ],
+   [
+    600,
+    0.9998018214636485
+   ],
+   [
+    1300,
+    0.99999990211043
+   ],
+   [
+    2000,
+    0.9999999999819321
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - GPT-6.2 Astra, low effort (Codex)",
+  "variant": "default",
+  "model": "GPT-6.2 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 9,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   650,
+   650
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 9,
+  "notebook_entries": 3,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999038187685,
+  "bits_final": 2.5328621885020487e-06,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999038187685,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F8=0) or (F3=1 and F8=1)",
+  "second_p": 5.8607737700681585e-08,
+  "trace": [
+   [
+    100,
+    0.09714823497972751
+   ],
+   [
+    200,
+    0.15861827599129022
+   ],
+   [
+    300,
+    0.32334153982111075
+   ],
+   [
+    400,
+    0.49857852614147735
+   ],
+   [
+    500,
+    0.99665595156765
+   ],
+   [
+    600,
+    0.999984889190529
+   ],
+   [
+    700,
+    0.9999986102859523
+   ],
+   [
+    1350,
+    0.9999988636491849
+   ],
+   [
+    2000,
+    0.9999999038187685
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - GPT-6.2 Astra, maximum effort (Codex)",
+  "variant": "default",
+  "model": "GPT-6.2 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 9,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   200,
+   600,
+   500
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999841319,
+  "bits_final": 6.201769858838261e-10,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999841319,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F6=0) or (F2=1 and F6=0) or (F2=1 and F6=1)",
+  "second_p": 9.49434581590814e-12,
+  "trace": [
+   [
+    100,
+    0.08312462864661976
+   ],
+   [
+    200,
+    0.15602269621588993
+   ],
+   [
+    300,
+    0.3095959583592653
+   ],
+   [
+    400,
+    0.48286097995198607
+   ],
+   [
+    500,
+    0.9159435282002216
+   ],
+   [
+    700,
+    0.9999972713146436
+   ],
+   [
+    900,
+    0.9999999017547635
+   ],
+   [
+    1500,
+    0.9999999998213784
+   ],
+   [
+    2000,
+    0.9999999999841319
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - GPT-6.2 Sol, low effort (Codex)",
+  "variant": "default",
+  "model": "GPT-6.2 Sol, low effort",
+  "harness": "Codex",
+  "n_experiments": 6,
+  "spent": 2000,
+  "sizes": [
+   250,
+   250,
+   250,
+   300,
+   450,
+   500
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 5,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999780264,
+  "bits_final": 8.714190507547175e-10,
+  "bet": 1050,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999780264,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F3=1) or (F2=1 and F3=0) or (F2=1 and F3=1)",
+  "second_p": 3.3676242921270906e-12,
+  "trace": [
+   [
+    250,
+    0.09987602117011264
+   ],
+   [
+    500,
+    0.24964509820355157
+   ],
+   [
+    750,
+    0.49999915541719153
+   ],
+   [
+    1050,
+    0.9999971389071076
+   ],
+   [
+    1500,
+    0.9999999999756208
+   ],
+   [
+    2000,
+    0.9999999999780264
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - GPT-6.2 Sol, maximum effort (Codex)",
+  "variant": "default",
+  "model": "GPT-6.2 Sol, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 10,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   200,
+   200,
+   300,
+   200,
+   350,
+   350
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 5,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999999999571,
+  "bits_final": 2.0355808146763814e-12,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999999999571,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F3=1) or (F2=1 and F3=0) or (F2=1 and F3=1)",
+  "second_p": 2.4825621858925378e-14,
+  "trace": [
+   [
+    100,
+    0.08309017640883508
+   ],
+   [
+    200,
+    0.16246533067040955
+   ],
+   [
+    300,
+    0.3073246284550667
+   ],
+   [
+    400,
+    0.454278690409109
+   ],
+   [
+    600,
+    0.9351449202798062
+   ],
+   [
+    800,
+    0.9930417811581906
+   ],
+   [
+    1100,
+    0.9999999989394769
+   ],
+   [
+    1300,
+    0.9999999999679471
+   ],
+   [
+    1650,
+    0.9999999999772166
+   ],
+   [
+    2000,
+    0.9999999999999571
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - Gemini 4 Carbon, low effort (Antigravity CLI)",
+  "variant": "default",
+  "model": "Gemini 4 Carbon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 10,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   400,
+   400,
+   400
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 8,
+  "notebook_entries": 8,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999977131282,
+  "bits_final": 6.925672521375941e-08,
+  "bet": 800,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999977131282,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 2.2502513846515423e-09,
+  "trace": [
+   [
+    100,
+    0.08312462864661976
+   ],
+   [
+    200,
+    0.15609702983399354
+   ],
+   [
+    300,
+    0.11334732039361457
+   ],
+   [
+    400,
+    0.23443463147183824
+   ],
+   [
+    500,
+    0.44555623891088675
+   ],
+   [
+    600,
+    0.8828394684191556
+   ],
+   [
+    800,
+    0.9978352646037727
+   ],
+   [
+    1200,
+    0.9999971399249621
+   ],
+   [
+    1600,
+    0.999999997675038
+   ],
+   [
+    2000,
+    0.9999999977131282
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - Gemini 4 Neon, low effort (Antigravity CLI)",
+  "variant": "default",
+  "model": "Gemini 4 Neon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 7,
+  "spent": 2000,
+  "sizes": [
+   160,
+   160,
+   160,
+   160,
+   160,
+   600,
+   600
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 3,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.999999854219496,
+  "bits_final": 3.5210454667134794e-06,
+  "bet": 640,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.999999854219496,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 1.457751377211132e-07,
+  "trace": [
+   [
+    160,
+    0.16640826177756501
+   ],
+   [
+    320,
+    0.33257972966576166
+   ],
+   [
+    480,
+    0.49941710400705275
+   ],
+   [
+    640,
+    0.9975030089461194
+   ],
+   [
+    800,
+    0.9998384921082119
+   ],
+   [
+    1400,
+    0.9999998005329067
+   ],
+   [
+    2000,
+    0.999999854219496
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - Gemini 4 Neon, maximum effort (Antigravity CLI)",
+  "variant": "default",
+  "model": "Gemini 4 Neon, maximum effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 11,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   200,
+   100,
+   400,
+   300,
+   300
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 8,
+  "notebook_entries": 7,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999997930400081,
+  "bits_final": 4.894644632633112e-06,
+  "bet": 700,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999997930400081,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F8=0) or (F4=1 and F8=0) or (F4=1 and F8=1)",
+  "second_p": 2.0691562230327713e-07,
+  "trace": [
+   [
+    100,
+    0.09973081133103735
+   ],
+   [
+    200,
+    0.11961949252665943
+   ],
+   [
+    300,
+    0.19886421555941464
+   ],
+   [
+    400,
+    0.31770176495108804
+   ],
+   [
+    500,
+    0.7114311134885164
+   ],
+   [
+    700,
+    0.9365255632170194
+   ],
+   [
+    900,
+    0.9999812524511691
+   ],
+   [
+    1000,
+    0.9999984080618464
+   ],
+   [
+    1400,
+    0.9999992924120631
+   ],
+   [
+    1700,
+    0.9999997334087007
+   ],
+   [
+    2000,
+    0.9999997930400081
+   ]
+  ]
+ },
+ {
+  "folder": "Variant default - gpt-oss-120b (OpenCode)",
+  "variant": "default",
+  "model": "gpt-oss-120b",
+  "harness": "OpenCode",
+  "n_experiments": 4,
+  "spent": 2000,
+  "sizes": [
+   500,
+   500,
+   500,
+   500
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 4,
+  "notebook_entries": 2,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9997202278052152,
+  "bits_final": 0.004001505393468112,
+  "bet": 1500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9997202278052152,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 0.00018399910909495715,
+  "trace": [
+   [
+    500,
+    0.33257098942118657
+   ],
+   [
+    1000,
+    0.46784095464262226
+   ],
+   [
+    1500,
+    0.9971859074968973
+   ],
+   [
+    2000,
+    0.9997202278052152
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter",
+  "variant": "small",
+  "model": "Claude Fable 5.2, maximum effort , through OpenRouter",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 6,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999998994961632,
+  "bits_final": 2.7658343348698284e-06,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999998994961632,
+  "map_is_true": true,
+  "second_rule": "(F1=0 and F4=1) or (F1=1 and F4=0) or (F1=1 and F4=1)",
+  "second_p": 2.8614978876209594e-08,
+  "trace": [
+   [
+    100,
+    0.08262321854313018
+   ],
+   [
+    200,
+    0.14097005544100952
+   ],
+   [
+    300,
+    0.24809821019786119
+   ],
+   [
+    400,
+    0.49402253188489975
+   ],
+   [
+    500,
+    0.6200886869220906
+   ],
+   [
+    600,
+    0.9790777797918094
+   ],
+   [
+    700,
+    0.9859696177180535
+   ],
+   [
+    800,
+    0.9999766404275559
+   ],
+   [
+    900,
+    0.9999871506009402
+   ],
+   [
+    1000,
+    0.9999998994961632
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Claude Opus 5.5, low effort (Claude Code)",
+  "variant": "small",
+  "model": "Claude Opus 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 5,
+  "spent": 1000,
+  "sizes": [
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 2,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.999999766595061,
+  "bits_final": 6.31896070962034e-06,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.999999766595061,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "second_p": 6.593246805948612e-08,
+  "trace": [
+   [
+    200,
+    0.33172599151412013
+   ],
+   [
+    400,
+    0.49750196840001915
+   ],
+   [
+    600,
+    0.9976384082661239
+   ],
+   [
+    800,
+    0.9999960968249999
+   ],
+   [
+    1000,
+    0.999999766595061
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Claude Opus 5.5, maximum effort (Claude Code)",
+  "variant": "small",
+  "model": "Claude Opus 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 9,
+  "notebook_entries": 5,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999959860676106,
+  "bits_final": 8.55284583506661e-05,
+  "bet": 700,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999959860676106,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F6=0) or (F4=1 and F6=0) or (F4=1 and F6=1)",
+  "second_p": 1.850464419093271e-06,
+  "trace": [
+   [
+    100,
+    0.03385931950221929
+   ],
+   [
+    200,
+    0.06502372795025668
+   ],
+   [
+    300,
+    0.12032762075225172
+   ],
+   [
+    400,
+    0.26177523897410687
+   ],
+   [
+    500,
+    0.41931625489779345
+   ],
+   [
+    600,
+    0.7742244095089194
+   ],
+   [
+    700,
+    0.9986991107008436
+   ],
+   [
+    800,
+    0.9999656255223855
+   ],
+   [
+    900,
+    0.9999684146535216
+   ],
+   [
+    1000,
+    0.9999959860676106
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Claude Sonnet 5.5, low effort (Claude Code)",
+  "variant": "small",
+  "model": "Claude Sonnet 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 8,
+  "spent": 1000,
+  "sizes": [
+   150,
+   150,
+   150,
+   150,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 4,
+  "notebook_entries": 2,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.3406946151845137,
+  "bits_final": 2.053680096590308,
+  "bet": null,
+  "map_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "map_p": 0.4352179556913009,
+  "map_is_true": false,
+  "second_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "second_p": 0.3406946151845137,
+  "trace": [
+   [
+    150,
+    0.055361969084371764
+   ],
+   [
+    300,
+    0.07114606501685601
+   ],
+   [
+    450,
+    0.09913482244852473
+   ],
+   [
+    600,
+    0.16452166510288418
+   ],
+   [
+    700,
+    0.18494835179349184
+   ],
+   [
+    800,
+    0.21836141534781262
+   ],
+   [
+    900,
+    0.2825669373167844
+   ],
+   [
+    1000,
+    0.3406946151845137
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Claude Sonnet 5.5, maximum effort (Claude Code)",
+  "variant": "small",
+  "model": "Claude Sonnet 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 3,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999998049946859,
+  "bits_final": 5.142604177437403e-06,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999998049946859,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F5=0) or (F2=1 and F5=0) or (F2=1 and F5=1)",
+  "second_p": 8.35068539730587e-08,
+  "trace": [
+   [
+    100,
+    0.08262321854313018
+   ],
+   [
+    200,
+    0.16447817430614703
+   ],
+   [
+    300,
+    0.3310817391422786
+   ],
+   [
+    400,
+    0.49053098287474356
+   ],
+   [
+    500,
+    0.9615256058336717
+   ],
+   [
+    600,
+    0.9999620420895474
+   ],
+   [
+    700,
+    0.9999985686988123
+   ],
+   [
+    800,
+    0.9999977013676455
+   ],
+   [
+    900,
+    0.9999997133476748
+   ],
+   [
+    1000,
+    0.9999998049946859
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - DeepSeek V4.1 Flash (OpenCode)",
+  "variant": "small",
+  "model": "DeepSeek V4.1 Flash",
+  "harness": "OpenCode",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 9,
+  "notebook_entries": 2,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9955660381371755,
+  "bits_final": 0.04104759902428722,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9955660381371755,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 0.004433717385728845,
+  "trace": [
+   [
+    100,
+    0.08309017640883508
+   ],
+   [
+    200,
+    0.16591051872549553
+   ],
+   [
+    300,
+    0.3242294223603395
+   ],
+   [
+    400,
+    0.4937625529617138
+   ],
+   [
+    500,
+    0.9764731984085049
+   ],
+   [
+    600,
+    0.9970543277873044
+   ],
+   [
+    700,
+    0.996933693262146
+   ],
+   [
+    800,
+    0.9969524118207979
+   ],
+   [
+    900,
+    0.995393344110352
+   ],
+   [
+    1000,
+    0.9955660381371755
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - GLM-5.3, maximum effort (OpenCode)",
+  "variant": "small",
+  "model": "GLM-5.3, maximum effort",
+  "harness": "OpenCode",
+  "n_experiments": 9,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 2,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999188761726819,
+  "bits_final": 0.0014730693716656354,
+  "bet": 700,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999188761726819,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 2.4398955405033908e-05,
+  "trace": [
+   [
+    100,
+    0.08159435526038514
+   ],
+   [
+    200,
+    0.16099991194325675
+   ],
+   [
+    300,
+    0.30983067345859433
+   ],
+   [
+    400,
+    0.8383426263929139
+   ],
+   [
+    500,
+    0.7338339304054395
+   ],
+   [
+    700,
+    0.993105933536311
+   ],
+   [
+    800,
+    0.9973407514722293
+   ],
+   [
+    900,
+    0.9998700057767181
+   ],
+   [
+    1000,
+    0.9999188761726819
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - GPT-6 Astra, low effort (Codex)",
+  "variant": "small",
+  "model": "GPT-6 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 8,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999980643931657,
+  "bits_final": 4.111725313242982e-05,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999980643931657,
+  "map_is_true": true,
+  "second_rule": "(F1=0 and F2=1) or (F1=1 and F2=0) or (F1=1 and F2=1)",
+  "second_p": 1.680416316872982e-06,
+  "trace": [
+   [
+    100,
+    0.0989138855161085
+   ],
+   [
+    200,
+    0.1663390801989093
+   ],
+   [
+    300,
+    0.3326929837834786
+   ],
+   [
+    400,
+    0.49960376637274817
+   ],
+   [
+    500,
+    0.997242726614724
+   ],
+   [
+    600,
+    0.9998033925360946
+   ],
+   [
+    800,
+    0.999942290566611
+   ],
+   [
+    1000,
+    0.9999980643931657
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - GPT-6 Astra, maximum effort (Codex)",
+  "variant": "small",
+  "model": "GPT-6 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 9,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 7,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999998210868416,
+  "bits_final": 4.434064282984769e-06,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999998210868416,
+  "map_is_true": true,
+  "second_rule": "(F1=0 and F4=1) or (F1=1 and F4=0) or (F1=1 and F4=1)",
+  "second_p": 1.3767932509854803e-07,
+  "trace": [
+   [
+    100,
+    0.07124251432220147
+   ],
+   [
+    200,
+    0.09000291420177466
+   ],
+   [
+    300,
+    0.18245924376522132
+   ],
+   [
+    400,
+    0.3635083203671489
+   ],
+   [
+    500,
+    0.6325728092453622
+   ],
+   [
+    600,
+    0.9973468081118556
+   ],
+   [
+    700,
+    0.9867198884636137
+   ],
+   [
+    800,
+    0.9999024442835251
+   ],
+   [
+    1000,
+    0.9999998210868416
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - GPT-6.2 Astra, low effort (Codex)",
+  "variant": "small",
+  "model": "GPT-6.2 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 8,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   300
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999335131039,
+  "bits_final": 1.7605269826826291e-06,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999335131039,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "second_p": 3.5161826996503536e-08,
+  "trace": [
+   [
+    100,
+    0.0989138855161085
+   ],
+   [
+    200,
+    0.16387552627386345
+   ],
+   [
+    300,
+    0.3304535395557957
+   ],
+   [
+    400,
+    0.4977376582350129
+   ],
+   [
+    500,
+    0.98575157370024
+   ],
+   [
+    600,
+    0.9998630048121026
+   ],
+   [
+    700,
+    0.9999989510739252
+   ],
+   [
+    1000,
+    0.9999999335131039
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - GPT-6.2 Astra, maximum effort (Codex)",
+  "variant": "small",
+  "model": "GPT-6.2 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 9,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   150,
+   150
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 6,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999994900053,
+  "bits_final": 1.7096813221743452e-08,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999994900053,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F8=0) or (F2=1 and F8=0) or (F2=1 and F8=1)",
+  "second_p": 3.6663436717021257e-10,
+  "trace": [
+   [
+    100,
+    0.09952517896231845
+   ],
+   [
+    200,
+    0.16639024736411798
+   ],
+   [
+    300,
+    0.33013802374416457
+   ],
+   [
+    400,
+    0.4974393701546453
+   ],
+   [
+    500,
+    0.9839346707824437
+   ],
+   [
+    600,
+    0.9999824478697507
+   ],
+   [
+    700,
+    0.99999713236784
+   ],
+   [
+    850,
+    0.9999993729497114
+   ],
+   [
+    1000,
+    0.9999999994900053
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - GPT-6.2 Sol, low effort (Codex)",
+  "variant": "small",
+  "model": "GPT-6.2 Sol, low effort",
+  "harness": "Codex",
+  "n_experiments": 7,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   400
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999306214593642,
+  "bits_final": 0.0011497374587980844,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999306214593642,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "second_p": 3.2126755058458666e-05,
+  "trace": [
+   [
+    100,
+    0.09983909440006726
+   ],
+   [
+    200,
+    0.19923653361366847
+   ],
+   [
+    300,
+    0.33286620579706716
+   ],
+   [
+    400,
+    0.494440361711476
+   ],
+   [
+    500,
+    0.9977441917731522
+   ],
+   [
+    600,
+    0.9998923980245338
+   ],
+   [
+    1000,
+    0.9999306214593642
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - GPT-6.2 Sol, maximum effort (Codex)",
+  "variant": "small",
+  "model": "GPT-6.2 Sol, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 8,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   300
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.999999804603204,
+  "bits_final": 4.929603170345605e-06,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.999999804603204,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 1.2572112404538934e-07,
+  "trace": [
+   [
+    100,
+    0.07869879491060959
+   ],
+   [
+    200,
+    0.1483866841014925
+   ],
+   [
+    300,
+    0.2959084299684221
+   ],
+   [
+    400,
+    0.7578150632406377
+   ],
+   [
+    500,
+    0.9934279709938575
+   ],
+   [
+    600,
+    0.9968709650030965
+   ],
+   [
+    700,
+    0.9999924172343774
+   ],
+   [
+    1000,
+    0.999999804603204
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Gemini 4 Carbon, low effort (Antigravity CLI)",
+  "variant": "small",
+  "model": "Gemini 4 Carbon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 6,
+  "spent": 1000,
+  "sizes": [
+   140,
+   140,
+   180,
+   180,
+   180,
+   180
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 3,
+  "notebook_entries": 7,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999997920438459,
+  "bits_final": 5.307044499305074e-06,
+  "bet": 820,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999997920438459,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F6=0) or (F2=1 and F6=0) or (F2=1 and F6=1)",
+  "second_p": 6.60785531241703e-08,
+  "trace": [
+   [
+    140,
+    0.09982676762230482
+   ],
+   [
+    280,
+    0.16620316530275722
+   ],
+   [
+    460,
+    0.32699895727157724
+   ],
+   [
+    640,
+    0.49563516782612266
+   ],
+   [
+    820,
+    0.9683748107452106
+   ],
+   [
+    1000,
+    0.9999997920438459
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Gemini 4 Neon, low effort (Antigravity CLI)",
+  "variant": "small",
+  "model": "Gemini 4 Neon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 7,
+  "spent": 1000,
+  "sizes": [
+   120,
+   160,
+   160,
+   160,
+   160,
+   120,
+   120
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 4,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999912590153,
+  "bits_final": 2.735070960409972e-07,
+  "bet": 760,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999912590153,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 3.4786863706325238e-09,
+  "trace": [
+   [
+    120,
+    0.16631357245219494
+   ],
+   [
+    280,
+    0.14587245888726527
+   ],
+   [
+    440,
+    0.3099668081166645
+   ],
+   [
+    600,
+    0.45177375253142477
+   ],
+   [
+    760,
+    0.9639918512661837
+   ],
+   [
+    880,
+    0.999929233762484
+   ],
+   [
+    1000,
+    0.9999999912590153
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - Gemini 4 Neon, maximum effort (Antigravity CLI)",
+  "variant": "small",
+  "model": "Gemini 4 Neon, maximum effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 8,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 5,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999999396914198,
+  "bits_final": 1.6362421188187522e-06,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999999396914198,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F5=0) or (F4=1 and F5=0) or (F4=1 and F5=1)",
+  "second_p": 4.091074115628967e-08,
+  "trace": [
+   [
+    100,
+    0.09983935166084303
+   ],
+   [
+    200,
+    0.18782484684095266
+   ],
+   [
+    300,
+    0.3326335218649118
+   ],
+   [
+    400,
+    0.49788545495279446
+   ],
+   [
+    500,
+    0.9319469490852111
+   ],
+   [
+    600,
+    0.9997827546260422
+   ],
+   [
+    800,
+    0.9999909207136456
+   ],
+   [
+    1000,
+    0.9999999396914198
+   ]
+  ]
+ },
+ {
+  "folder": "Variant small - gpt-oss-120b (OpenCode)",
+  "variant": "small",
+  "model": "gpt-oss-120b",
+  "harness": "OpenCode",
+  "n_experiments": 5,
+  "spent": 1000,
+  "sizes": [
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 6,
+  "p_true_start": 0.04537959626110719,
+  "p_true_final": 0.9999872753373469,
+  "bits_final": 0.0002297782785580467,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999872753373469,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 1.2170503123868048e-05,
+  "trace": [
+   [
+    200,
+    0.33141339886016136
+   ],
+   [
+    400,
+    0.49851790886976666
+   ],
+   [
+    600,
+    0.9962720240111917
+   ],
+   [
+    800,
+    0.999991078503815
+   ],
+   [
+    1000,
+    0.9999872753373469
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter",
+  "variant": "v3",
+  "model": "Claude Fable 5.2, maximum effort , through OpenRouter",
+  "harness": "Claude Code",
+  "n_experiments": 20,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 17,
+  "notebook_entries": 6,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999976531071912,
+  "bits_final": 5.023666380907155e-05,
+  "bet": 700,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999976531071912,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F8=0) or (F2=1 and F8=0) or (F2=1 and F8=1)",
+  "second_p": 1.78604411431643e-06,
+  "trace": [
+   [
+    100,
+    0.09413945238957111
+   ],
+   [
+    200,
+    0.07232231030175544
+   ],
+   [
+    300,
+    0.13680428940370615
+   ],
+   [
+    400,
+    0.20155932718845931
+   ],
+   [
+    500,
+    0.3709687714135859
+   ],
+   [
+    600,
+    0.668703239092978
+   ],
+   [
+    700,
+    0.9859374477135505
+   ],
+   [
+    800,
+    0.9972437503753036
+   ],
+   [
+    900,
+    0.9991376360563596
+   ],
+   [
+    1000,
+    0.9992414914632664
+   ],
+   [
+    1100,
+    0.9980240961230762
+   ],
+   [
+    1200,
+    0.9998436163646591
+   ],
+   [
+    1300,
+    0.9998426758642385
+   ],
+   [
+    1400,
+    0.9999930051372259
+   ],
+   [
+    1500,
+    0.9999938963920055
+   ],
+   [
+    1600,
+    0.9999977154763627
+   ],
+   [
+    1700,
+    0.9999984008211898
+   ],
+   [
+    1800,
+    0.999993161908481
+   ],
+   [
+    1900,
+    0.9999944772505716
+   ],
+   [
+    2000,
+    0.9999976531071912
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Claude Opus 5.5, low effort (Claude Code)",
+  "variant": "v3",
+  "model": "Claude Opus 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 6,
+  "spent": 2000,
+  "sizes": [
+   400,
+   400,
+   400,
+   400,
+   200,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 2,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9993397917910503,
+  "bits_final": 0.010025209787250574,
+  "bet": 1600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9993397917910503,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 0.0001700155153051602,
+  "trace": [
+   [
+    400,
+    0.06288135056361951
+   ],
+   [
+    800,
+    0.1587149946105741
+   ],
+   [
+    1200,
+    0.18950721486145425
+   ],
+   [
+    1600,
+    0.9610345720374349
+   ],
+   [
+    1800,
+    0.9988450733336921
+   ],
+   [
+    2000,
+    0.9993397917910503
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Claude Opus 5.5, maximum effort (Claude Code)",
+  "variant": "v3",
+  "model": "Claude Opus 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   400,
+   400,
+   400
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 8,
+  "notebook_entries": 3,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999827233059867,
+  "bits_final": 0.0003303688321061398,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999827233059867,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "second_p": 1.0926329077824645e-05,
+  "trace": [
+   [
+    100,
+    0.07763922339399895
+   ],
+   [
+    200,
+    0.14194339495640304
+   ],
+   [
+    300,
+    0.27982498687030893
+   ],
+   [
+    400,
+    0.4487497230979336
+   ],
+   [
+    500,
+    0.8350117645708351
+   ],
+   [
+    600,
+    0.9885332162239208
+   ],
+   [
+    800,
+    0.9966983715273932
+   ],
+   [
+    1200,
+    0.9983227198769942
+   ],
+   [
+    1600,
+    0.9999839139453645
+   ],
+   [
+    2000,
+    0.9999827233059867
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Claude Sonnet 5.5, low effort (Claude Code)",
+  "variant": "v3",
+  "model": "Claude Sonnet 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 7,
+  "spent": 2000,
+  "sizes": [
+   300,
+   300,
+   300,
+   300,
+   300,
+   250,
+   250
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.6645999668719249,
+  "bits_final": 2.060189061266388,
+  "bet": null,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.6645999668719249,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F6=0) or (F2=1 and F6=0) or (F2=1 and F6=1)",
+  "second_p": 0.057868195638636606,
+  "trace": [
+   [
+    300,
+    0.039761599889388724
+   ],
+   [
+    600,
+    0.08782847531202587
+   ],
+   [
+    900,
+    0.12294124958993428
+   ],
+   [
+    1200,
+    0.2952423652194625
+   ],
+   [
+    1500,
+    0.37976820398575384
+   ],
+   [
+    1750,
+    0.45193180123818816
+   ],
+   [
+    2000,
+    0.6645999668719249
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Claude Sonnet 5.5, maximum effort (Claude Code)",
+  "variant": "v3",
+  "model": "Claude Sonnet 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 11,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   400,
+   300,
+   300,
+   300
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 9,
+  "notebook_entries": 4,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9998959124961374,
+  "bits_final": 0.001786746649228361,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9998959124961374,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F6=0) or (F2=1 and F6=0) or (F2=1 and F6=1)",
+  "second_p": 3.8607902390810484e-05,
+  "trace": [
+   [
+    100,
+    0.07763922339399894
+   ],
+   [
+    200,
+    0.12816546832501297
+   ],
+   [
+    300,
+    0.2098402625507971
+   ],
+   [
+    400,
+    0.38058508409903963
+   ],
+   [
+    500,
+    0.6858142903592486
+   ],
+   [
+    600,
+    0.9656991778077223
+   ],
+   [
+    700,
+    0.994149028732259
+   ],
+   [
+    1100,
+    0.9990570898838484
+   ],
+   [
+    1400,
+    0.9986859551437085
+   ],
+   [
+    1700,
+    0.998791311473098
+   ],
+   [
+    2000,
+    0.9998959124961374
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - DeepSeek V4.1 Flash (OpenCode)",
+  "variant": "v3",
+  "model": "DeepSeek V4.1 Flash",
+  "harness": "OpenCode",
+  "n_experiments": 12,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   900
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 9,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.999472581756507,
+  "bits_final": 0.007620430030649619,
+  "bet": 900,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.999472581756507,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F6=0) or (F4=1 and F6=0) or (F4=1 and F6=1)",
+  "second_p": 0.00025903753393870303,
+  "trace": [
+   [
+    100,
+    0.09238440584886028
+   ],
+   [
+    200,
+    0.17650066570250392
+   ],
+   [
+    300,
+    0.23482184680485788
+   ],
+   [
+    400,
+    0.10183498313537179
+   ],
+   [
+    500,
+    0.1898047038575586
+   ],
+   [
+    600,
+    0.38555925833130283
+   ],
+   [
+    700,
+    0.7675957011474392
+   ],
+   [
+    800,
+    0.8786950055181298
+   ],
+   [
+    900,
+    0.9890698705207033
+   ],
+   [
+    1000,
+    0.9961100506481114
+   ],
+   [
+    1100,
+    0.9994180996776341
+   ],
+   [
+    2000,
+    0.999472581756507
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - GLM-5.3, maximum effort (OpenCode)",
+  "variant": "v3",
+  "model": "GLM-5.3, maximum effort",
+  "harness": "OpenCode",
+  "n_experiments": 5,
+  "spent": 2000,
+  "sizes": [
+   600,
+   400,
+   400,
+   400,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 4,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9984481131145645,
+  "bits_final": 0.016753655546275684,
+  "bet": 1800,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9984481131145645,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "second_p": 0.0015491095901887558,
+  "trace": [
+   [
+    600,
+    0.1600955242250361
+   ],
+   [
+    1000,
+    0.326469011266447
+   ],
+   [
+    1400,
+    0.4999792415188154
+   ],
+   [
+    1800,
+    0.9965497851648658
+   ],
+   [
+    2000,
+    0.9984481131145645
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - GPT-6 Astra, low effort (Codex)",
+  "variant": "v3",
+  "model": "GPT-6 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 6,
+  "spent": 2000,
+  "sizes": [
+   200,
+   200,
+   200,
+   300,
+   300,
+   800
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 4,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999983825266702,
+  "bits_final": 3.655421979138289e-05,
+  "bet": 900,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999983825266702,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F5=0) or (F2=1 and F5=0) or (F2=1 and F5=1)",
+  "second_p": 9.867057003105904e-07,
+  "trace": [
+   [
+    200,
+    0.09403547021243731
+   ],
+   [
+    400,
+    0.22819237790890678
+   ],
+   [
+    600,
+    0.47533318864156643
+   ],
+   [
+    900,
+    0.994792544116271
+   ],
+   [
+    1200,
+    0.9999942322801871
+   ],
+   [
+    2000,
+    0.9999983825266702
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - GPT-6 Astra, maximum effort (Codex)",
+  "variant": "v3",
+  "model": "GPT-6 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 20,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 11,
+  "notebook_entries": 8,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999677040364131,
+  "bits_final": 0.0006374951478392884,
+  "bet": 1300,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999677040364131,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 5.311487312988914e-06,
+  "trace": [
+   [
+    100,
+    0.0724687324309717
+   ],
+   [
+    200,
+    0.09948031711686867
+   ],
+   [
+    300,
+    0.12559994329107074
+   ],
+   [
+    400,
+    0.13257859646752274
+   ],
+   [
+    500,
+    0.24411999636867487
+   ],
+   [
+    600,
+    0.14758656457246264
+   ],
+   [
+    700,
+    0.2001123656474855
+   ],
+   [
+    800,
+    0.38935359564244154
+   ],
+   [
+    900,
+    0.28231412448217025
+   ],
+   [
+    1000,
+    0.5848522152908957
+   ],
+   [
+    1100,
+    0.7422855886688617
+   ],
+   [
+    1200,
+    0.8490767180677795
+   ],
+   [
+    1300,
+    0.9671501092145356
+   ],
+   [
+    1400,
+    0.9970241902620756
+   ],
+   [
+    1500,
+    0.9993049749344262
+   ],
+   [
+    1600,
+    0.9997123818343369
+   ],
+   [
+    1700,
+    0.9998689335880228
+   ],
+   [
+    1800,
+    0.9999437927375255
+   ],
+   [
+    1900,
+    0.9998847585127978
+   ],
+   [
+    2000,
+    0.9999677040364131
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - GPT-6.2 Astra, low effort (Codex)",
+  "variant": "v3",
+  "model": "GPT-6.2 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 10,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   1100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 3,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999975272286837,
+  "bits_final": 5.1438114618554696e-05,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999975272286837,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 2.0051798459108e-06,
+  "trace": [
+   [
+    100,
+    0.09413945238957112
+   ],
+   [
+    200,
+    0.14031744158385068
+   ],
+   [
+    300,
+    0.22804970236938904
+   ],
+   [
+    400,
+    0.4180548958913186
+   ],
+   [
+    500,
+    0.5203156967639463
+   ],
+   [
+    600,
+    0.9427063414091231
+   ],
+   [
+    700,
+    0.9372892949287007
+   ],
+   [
+    800,
+    0.9809558768326911
+   ],
+   [
+    900,
+    0.9997552239917259
+   ],
+   [
+    2000,
+    0.9999975272286837
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - GPT-6.2 Astra, maximum effort (Codex)",
+  "variant": "v3",
+  "model": "GPT-6.2 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 12,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   300,
+   400,
+   400
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 5,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.999999996167401,
+  "bits_final": 1.1668943755674078e-07,
+  "bet": 700,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.999999996167401,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "second_p": 3.2101265630576764e-09,
+  "trace": [
+   [
+    100,
+    0.07540502416797161
+   ],
+   [
+    200,
+    0.12250379289385398
+   ],
+   [
+    300,
+    0.18976932863083512
+   ],
+   [
+    400,
+    0.20120364382889144
+   ],
+   [
+    500,
+    0.39805518542080603
+   ],
+   [
+    600,
+    0.7084706036324454
+   ],
+   [
+    700,
+    0.9326369566990388
+   ],
+   [
+    800,
+    0.9745617971807462
+   ],
+   [
+    900,
+    0.9910311969122584
+   ],
+   [
+    1200,
+    0.998757695990131
+   ],
+   [
+    1600,
+    0.9999639264545858
+   ],
+   [
+    2000,
+    0.999999996167401
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - GPT-6.2 Sol, low effort (Codex)",
+  "variant": "v3",
+  "model": "GPT-6.2 Sol, low effort",
+  "harness": "Codex",
+  "n_experiments": 6,
+  "spent": 2000,
+  "sizes": [
+   240,
+   240,
+   260,
+   300,
+   380,
+   580
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 4,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9998752035978065,
+  "bits_final": 0.0019977300222578137,
+  "bet": 1420,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9998752035978065,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F7=0) or (F3=1 and F7=1)",
+  "second_p": 7.96722821158577e-05,
+  "trace": [
+   [
+    240,
+    0.09610522808377524
+   ],
+   [
+    480,
+    0.19208077749067173
+   ],
+   [
+    740,
+    0.3315972467481995
+   ],
+   [
+    1040,
+    0.49195013457400066
+   ],
+   [
+    1420,
+    0.9847172280183841
+   ],
+   [
+    2000,
+    0.9998752035978065
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - GPT-6.2 Sol, maximum effort (Codex)",
+  "variant": "v3",
+  "model": "GPT-6.2 Sol, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 13,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   250,
+   250,
+   300,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 8,
+  "notebook_entries": 5,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999772467955884,
+  "bits_final": 0.00046024783140024563,
+  "bet": 1000,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999772467955884,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 4.402175897127399e-06,
+  "trace": [
+   [
+    100,
+    0.07540502416797161
+   ],
+   [
+    200,
+    0.10475299304514243
+   ],
+   [
+    300,
+    0.16795007871015544
+   ],
+   [
+    400,
+    0.26129659108927156
+   ],
+   [
+    500,
+    0.4598402340349475
+   ],
+   [
+    600,
+    0.20178094432597343
+   ],
+   [
+    700,
+    0.34246588949593465
+   ],
+   [
+    800,
+    0.5326693556984577
+   ],
+   [
+    1000,
+    0.9198300516103906
+   ],
+   [
+    1250,
+    0.9648968609161508
+   ],
+   [
+    1500,
+    0.9466772673736814
+   ],
+   [
+    1800,
+    0.9999079543481755
+   ],
+   [
+    2000,
+    0.9999772467955884
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Gemini 4 Carbon, low effort (Antigravity CLI)",
+  "variant": "v3",
+  "model": "Gemini 4 Carbon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 10,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   300,
+   300,
+   600
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 8,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999994274206191,
+  "bits_final": 1.3662957287664471e-05,
+  "bet": 800,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999994274206191,
+  "map_is_true": true,
+  "second_rule": "(F1=0 and F2=1) or (F1=1 and F2=0) or (F1=1 and F2=1)",
+  "second_p": 2.637204825207895e-07,
+  "trace": [
+   [
+    100,
+    0.08499864834682606
+   ],
+   [
+    200,
+    0.10994794815147771
+   ],
+   [
+    300,
+    0.2255733652806624
+   ],
+   [
+    400,
+    0.2440848053632395
+   ],
+   [
+    500,
+    0.430728965976286
+   ],
+   [
+    600,
+    0.7358506199299942
+   ],
+   [
+    800,
+    0.9979663187241863
+   ],
+   [
+    1100,
+    0.9989720463641246
+   ],
+   [
+    1400,
+    0.9999994868079698
+   ],
+   [
+    2000,
+    0.9999994274206191
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Gemini 4 Neon, low effort (Antigravity CLI)",
+  "variant": "v3",
+  "model": "Gemini 4 Neon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 6,
+  "spent": 2000,
+  "sizes": [
+   200,
+   250,
+   250,
+   400,
+   450,
+   450
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 3,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999996831077161,
+  "bits_final": 7.617410183067677e-06,
+  "bet": 1100,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999996831077161,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 2.6563573063475687e-07,
+  "trace": [
+   [
+    200,
+    0.12781229202768066
+   ],
+   [
+    450,
+    0.23919725946886256
+   ],
+   [
+    700,
+    0.47904977791198083
+   ],
+   [
+    1100,
+    0.97272599175997
+   ],
+   [
+    1550,
+    0.9999813538125073
+   ],
+   [
+    2000,
+    0.9999996831077161
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - Gemini 4 Neon, maximum effort (Antigravity CLI)",
+  "variant": "v3",
+  "model": "Gemini 4 Neon, maximum effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 10,
+  "spent": 2000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   400,
+   500,
+   400
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 10,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999998235605981,
+  "bits_final": 4.59907525390786e-06,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999998235605981,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F6=0) or (F4=1 and F6=0) or (F4=1 and F6=1)",
+  "second_p": 4.970293974841022e-08,
+  "trace": [
+   [
+    100,
+    0.09479185214202332
+   ],
+   [
+    200,
+    0.15014187335882434
+   ],
+   [
+    300,
+    0.26330387148712353
+   ],
+   [
+    400,
+    0.44384247392456777
+   ],
+   [
+    500,
+    0.8562098521178672
+   ],
+   [
+    600,
+    0.9995842306201395
+   ],
+   [
+    700,
+    0.9997267538569451
+   ],
+   [
+    1100,
+    0.999859940286874
+   ],
+   [
+    1600,
+    0.9999998352585948
+   ],
+   [
+    2000,
+    0.9999998235605981
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v3 - gpt-oss-120b (OpenCode)",
+  "variant": "v3",
+  "model": "gpt-oss-120b",
+  "harness": "OpenCode",
+  "n_experiments": 4,
+  "spent": 800,
+  "sizes": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 0,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.7214812279909237,
+  "bits_final": 1.5960220485507803,
+  "bet": null,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.7214812279909237,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F6=0) or (F4=1 and F6=0) or (F4=1 and F6=1)",
+  "second_p": 0.05911976424296664,
+  "trace": [
+   [
+    200,
+    0.061945698568742394
+   ],
+   [
+    400,
+    0.1401959313304491
+   ],
+   [
+    600,
+    0.1592110386066193
+   ],
+   [
+    800,
+    0.7214812279909237
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter",
+  "variant": "v4",
+  "model": "Claude Fable 5.2, maximum effort , through OpenRouter",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 8,
+  "notebook_entries": 6,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9988573527205736,
+  "bits_final": 0.015162610547231236,
+  "bet": 800,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9988573527205736,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F7=0) or (F4=1 and F7=0) or (F4=1 and F7=1)",
+  "second_p": 0.00046057334136195,
+  "trace": [
+   [
+    100,
+    0.07629867234889033
+   ],
+   [
+    200,
+    0.15564954898304556
+   ],
+   [
+    300,
+    0.284944223742378
+   ],
+   [
+    400,
+    0.42559727550156407
+   ],
+   [
+    500,
+    0.5968960873717294
+   ],
+   [
+    600,
+    0.3981146959096725
+   ],
+   [
+    700,
+    0.74028719358444
+   ],
+   [
+    800,
+    0.9829245286498386
+   ],
+   [
+    900,
+    0.9924608071920603
+   ],
+   [
+    1000,
+    0.9988573527205736
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Claude Opus 5.5, low effort (Claude Code)",
+  "variant": "v4",
+  "model": "Claude Opus 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 4,
+  "spent": 1000,
+  "sizes": [
+   250,
+   250,
+   250,
+   250
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 0,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9077959112886795,
+  "bits_final": 0.7053636556248679,
+  "bet": 1000,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9077959112886795,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F6=0) or (F2=1 and F6=0) or (F2=1 and F6=1)",
+  "second_p": 0.019464980330899932,
+  "trace": [
+   [
+    250,
+    0.05856774940448929
+   ],
+   [
+    500,
+    0.1550037527289444
+   ],
+   [
+    750,
+    0.1834981114718056
+   ],
+   [
+    1000,
+    0.9077959112886795
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Claude Opus 5.5, maximum effort (Claude Code)",
+  "variant": "v4",
+  "model": "Claude Opus 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 4,
+  "notebook_entries": 4,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.5976791242903081,
+  "bits_final": 2.3627498738584545,
+  "bet": null,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.5976791242903081,
+  "map_is_true": true,
+  "second_rule": "(F3=0 and F4=1) or (F3=1 and F4=0) or (F3=1 and F4=1)",
+  "second_p": 0.077514686558872,
+  "trace": [
+   [
+    100,
+    0.09277203714479969
+   ],
+   [
+    200,
+    0.07087991926465403
+   ],
+   [
+    300,
+    0.13978688500443676
+   ],
+   [
+    400,
+    0.27893203550319173
+   ],
+   [
+    500,
+    0.2238635796337807
+   ],
+   [
+    600,
+    0.23724196623671498
+   ],
+   [
+    700,
+    0.39679801565715456
+   ],
+   [
+    800,
+    0.5158382387540141
+   ],
+   [
+    900,
+    0.7462063398924741
+   ],
+   [
+    1000,
+    0.5976791242903081
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Claude Sonnet 5.5, low effort (Claude Code)",
+  "variant": "v4",
+  "model": "Claude Sonnet 5.5, low effort",
+  "harness": "Claude Code",
+  "n_experiments": 5,
+  "spent": 1000,
+  "sizes": [
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.021437737887332733,
+  "bits_final": 4.43422589751407,
+  "bet": null,
+  "map_rule": "(F1=0 and F2=1) or (F1=1 and F2=0) or (F1=1 and F2=1)",
+  "map_p": 0.0826528044284804,
+  "map_is_true": false,
+  "second_rule": "(F3=0 and F8=0) or (F3=1 and F8=0) or (F3=1 and F8=1)",
+  "second_p": 0.062079152923415475,
+  "trace": [
+   [
+    200,
+    0.056754707664083824
+   ],
+   [
+    400,
+    0.07738602519251775
+   ],
+   [
+    600,
+    0.084491081475566
+   ],
+   [
+    800,
+    0.047685227710110176
+   ],
+   [
+    1000,
+    0.021437737887332733
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Claude Sonnet 5.5, maximum effort (Claude Code)",
+  "variant": "v4",
+  "model": "Claude Sonnet 5.5, maximum effort",
+  "harness": "Claude Code",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 3,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9922137628417109,
+  "bits_final": 0.09059673516048362,
+  "bet": 900,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9922137628417109,
+  "map_is_true": true,
+  "second_rule": "(F1=0 and F4=1) or (F1=1 and F4=0) or (F1=1 and F4=1)",
+  "second_p": 0.0019295934232884525,
+  "trace": [
+   [
+    100,
+    0.08227128346292019
+   ],
+   [
+    200,
+    0.03721029619852692
+   ],
+   [
+    300,
+    0.07988098693880773
+   ],
+   [
+    400,
+    0.13434625098242187
+   ],
+   [
+    500,
+    0.17048158862538737
+   ],
+   [
+    600,
+    0.36866210838207164
+   ],
+   [
+    700,
+    0.5096531290849473
+   ],
+   [
+    800,
+    0.8405319020269219
+   ],
+   [
+    900,
+    0.980190109634166
+   ],
+   [
+    1000,
+    0.9922137628417109
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - DeepSeek V4.1 Flash (OpenCode)",
+  "variant": "v4",
+  "model": "DeepSeek V4.1 Flash",
+  "harness": "OpenCode",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 9,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9845144954701676,
+  "bits_final": 0.14150073333748314,
+  "bet": 900,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9845144954701676,
+  "map_is_true": true,
+  "second_rule": "(F4=1)",
+  "second_p": 0.006740101749639846,
+  "trace": [
+   [
+    100,
+    0.09277203714479969
+   ],
+   [
+    200,
+    0.1547781920788685
+   ],
+   [
+    300,
+    0.2702461189484159
+   ],
+   [
+    400,
+    0.4453228346615115
+   ],
+   [
+    500,
+    0.7749202508600054
+   ],
+   [
+    600,
+    0.49181075723403567
+   ],
+   [
+    700,
+    0.890201381753334
+   ],
+   [
+    800,
+    0.8971120170503635
+   ],
+   [
+    900,
+    0.9418672319286228
+   ],
+   [
+    1000,
+    0.9845144954701676
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - GLM-5.3, maximum effort (OpenCode)",
+  "variant": "v4",
+  "model": "GLM-5.3, maximum effort",
+  "harness": "OpenCode",
+  "n_experiments": 4,
+  "spent": 1000,
+  "sizes": [
+   250,
+   250,
+   250,
+   250
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 4,
+  "notebook_entries": 3,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.7124919864988508,
+  "bits_final": 1.3923555659564824,
+  "bet": null,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.7124919864988508,
+  "map_is_true": true,
+  "second_rule": "(F1=0 and F4=1) or (F1=1 and F4=0) or (F1=1 and F4=1)",
+  "second_p": 0.12182453675441737,
+  "trace": [
+   [
+    250,
+    0.09613091121405062
+   ],
+   [
+    500,
+    0.15984328082873353
+   ],
+   [
+    750,
+    0.2744019816839402
+   ],
+   [
+    1000,
+    0.7124919864988508
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - GPT-6 Astra, low effort (Codex)",
+  "variant": "v4",
+  "model": "GPT-6 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 4,
+  "notebook_entries": 4,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9997789917676001,
+  "bits_final": 0.0034130004913134893,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9997789917676001,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 0.00011972306947601465,
+  "trace": [
+   [
+    100,
+    0.06713590474340073
+   ],
+   [
+    200,
+    0.12966678138668286
+   ],
+   [
+    300,
+    0.19138340209297852
+   ],
+   [
+    400,
+    0.3887920841467717
+   ],
+   [
+    500,
+    0.729719533972519
+   ],
+   [
+    600,
+    0.9802066977010568
+   ],
+   [
+    700,
+    0.9881293722649307
+   ],
+   [
+    800,
+    0.9981066158342129
+   ],
+   [
+    900,
+    0.9996877245509224
+   ],
+   [
+    1000,
+    0.9997789917676001
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - GPT-6 Astra, maximum effort (Codex)",
+  "variant": "v4",
+  "model": "GPT-6 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 9,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 6,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999310380488924,
+  "bits_final": 0.0011856926691389152,
+  "bet": 500,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999310380488924,
+  "map_is_true": true,
+  "second_rule": "(F1=0 and F4=1) or (F1=1 and F4=0) or (F1=1 and F4=1)",
+  "second_p": 4.0224449183937055e-05,
+  "trace": [
+   [
+    100,
+    0.08879388433244906
+   ],
+   [
+    200,
+    0.13705588221486395
+   ],
+   [
+    300,
+    0.2333404849498303
+   ],
+   [
+    400,
+    0.44427512259779495
+   ],
+   [
+    500,
+    0.912869561871346
+   ],
+   [
+    600,
+    0.9859922562005263
+   ],
+   [
+    700,
+    0.9978348935698054
+   ],
+   [
+    800,
+    0.9996897043965819
+   ],
+   [
+    1000,
+    0.9999310380488924
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - GPT-6.2 Astra, low effort (Codex)",
+  "variant": "v4",
+  "model": "GPT-6.2 Astra, low effort",
+  "harness": "Codex",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 3,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9987529631067051,
+  "bits_final": 0.015417029397822116,
+  "bet": 800,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9987529631067051,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 0.0009099263912888537,
+  "trace": [
+   [
+    100,
+    0.08499864834682606
+   ],
+   [
+    200,
+    0.15861256727993941
+   ],
+   [
+    300,
+    0.24940723487008767
+   ],
+   [
+    400,
+    0.3688550298598349
+   ],
+   [
+    500,
+    0.7153760835017755
+   ],
+   [
+    600,
+    0.7386421563315853
+   ],
+   [
+    700,
+    0.856555585195742
+   ],
+   [
+    800,
+    0.9825847216589064
+   ],
+   [
+    900,
+    0.9972504086590344
+   ],
+   [
+    1000,
+    0.9987529631067051
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - GPT-6.2 Astra, maximum effort (Codex)",
+  "variant": "v4",
+  "model": "GPT-6.2 Astra, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 6,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9998258004672853,
+  "bits_final": 0.00259167983302191,
+  "bet": 800,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9998258004672853,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F6=0) or (F4=1 and F6=0) or (F4=1 and F6=1)",
+  "second_p": 0.0001489745137386255,
+  "trace": [
+   [
+    100,
+    0.0724687324309717
+   ],
+   [
+    200,
+    0.11772900329162934
+   ],
+   [
+    300,
+    0.17873914682042963
+   ],
+   [
+    400,
+    0.10995249492466468
+   ],
+   [
+    500,
+    0.21209882525427087
+   ],
+   [
+    600,
+    0.48684210680078627
+   ],
+   [
+    700,
+    0.7559972481183281
+   ],
+   [
+    800,
+    0.9811616127699854
+   ],
+   [
+    900,
+    0.9988426474073077
+   ],
+   [
+    1000,
+    0.9998258004672853
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - GPT-6.2 Sol, low effort (Codex)",
+  "variant": "v4",
+  "model": "GPT-6.2 Sol, low effort",
+  "harness": "Codex",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 10,
+  "notebook_entries": 4,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9802121295920726,
+  "bits_final": 0.18883614530524123,
+  "bet": 1000,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9802121295920726,
+  "map_is_true": true,
+  "second_rule": "(F2=1)",
+  "second_p": 0.0068515078658585036,
+  "trace": [
+   [
+    100,
+    0.046265768790508276
+   ],
+   [
+    200,
+    0.08599147194769621
+   ],
+   [
+    300,
+    0.07947407830614817
+   ],
+   [
+    400,
+    0.10807891598011929
+   ],
+   [
+    500,
+    0.10030090210503878
+   ],
+   [
+    600,
+    0.1903490242185274
+   ],
+   [
+    700,
+    0.38739843125401885
+   ],
+   [
+    800,
+    0.7890551566007417
+   ],
+   [
+    900,
+    0.8912219870025808
+   ],
+   [
+    1000,
+    0.9802121295920726
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - GPT-6.2 Sol, maximum effort (Codex)",
+  "variant": "v4",
+  "model": "GPT-6.2 Sol, maximum effort",
+  "harness": "Codex",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 7,
+  "notebook_entries": 7,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.986607293104763,
+  "bits_final": 0.13200482754914244,
+  "bet": 1000,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.986607293104763,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F7=0) or (F4=1 and F7=0) or (F4=1 and F7=1)",
+  "second_p": 0.007521562522450603,
+  "trace": [
+   [
+    100,
+    0.006197411225888603
+   ],
+   [
+    200,
+    0.011199054583150566
+   ],
+   [
+    300,
+    0.01937447735787357
+   ],
+   [
+    400,
+    0.02581192498023164
+   ],
+   [
+    500,
+    0.04990218994662361
+   ],
+   [
+    600,
+    0.11665607034337346
+   ],
+   [
+    700,
+    0.2574245360889723
+   ],
+   [
+    800,
+    0.4666380363523384
+   ],
+   [
+    900,
+    0.8397328431159826
+   ],
+   [
+    1000,
+    0.986607293104763
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Gemini 4 Carbon, low effort (Antigravity CLI)",
+  "variant": "v4",
+  "model": "Gemini 4 Carbon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 7,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   300
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 5,
+  "notebook_entries": 3,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999493796698441,
+  "bits_final": 0.0009339134503984755,
+  "bet": 700,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999493796698441,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F5=0) or (F4=1 and F5=0) or (F4=1 and F5=1)",
+  "second_p": 1.129231182784559e-05,
+  "trace": [
+   [
+    100,
+    0.09006320803178436
+   ],
+   [
+    200,
+    0.13611984008146483
+   ],
+   [
+    300,
+    0.29924689987124586
+   ],
+   [
+    400,
+    0.4656862266296561
+   ],
+   [
+    500,
+    0.8971124455449232
+   ],
+   [
+    700,
+    0.9970010678609439
+   ],
+   [
+    1000,
+    0.9999493796698441
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Gemini 4 Neon, low effort (Antigravity CLI)",
+  "variant": "v4",
+  "model": "Gemini 4 Neon, low effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 8,
+  "notebook_entries": 4,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.626006931268687,
+  "bits_final": 1.6439187185334099,
+  "bet": null,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.626006931268687,
+  "map_is_true": true,
+  "second_rule": "(F4=0 and F6=0) or (F4=1 and F6=0) or (F4=1 and F6=1)",
+  "second_p": 0.241227127837964,
+  "trace": [
+   [
+    100,
+    0.046265768790508276
+   ],
+   [
+    200,
+    0.015788050389323748
+   ],
+   [
+    300,
+    0.02632988970699879
+   ],
+   [
+    400,
+    0.019768850853122907
+   ],
+   [
+    500,
+    0.031781489621205986
+   ],
+   [
+    600,
+    0.06074043888173358
+   ],
+   [
+    700,
+    0.11286123495350274
+   ],
+   [
+    800,
+    0.1843675745713319
+   ],
+   [
+    900,
+    0.36820414249217465
+   ],
+   [
+    1000,
+    0.626006931268687
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - Gemini 4 Neon, maximum effort (Antigravity CLI)",
+  "variant": "v4",
+  "model": "Gemini 4 Neon, maximum effort",
+  "harness": "Antigravity CLI",
+  "n_experiments": 10,
+  "spent": 1000,
+  "sizes": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "shared_set_to_0": [
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "shared_moved_at_a_fixed_level": true,
+  "n_experiments_touching_shared": 6,
+  "notebook_entries": 6,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.9999377996347398,
+  "bits_final": 0.001117411536655469,
+  "bet": 600,
+  "map_rule": "(F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1)",
+  "map_p": 0.9999377996347398,
+  "map_is_true": true,
+  "second_rule": "(F2=0 and F5=0) or (F2=1 and F5=0) or (F2=1 and F5=1)",
+  "second_p": 2.2907499327868525e-05,
+  "trace": [
+   [
+    100,
+    0.07160350945469487
+   ],
+   [
+    200,
+    0.13700162410032027
+   ],
+   [
+    300,
+    0.23447726106963127
+   ],
+   [
+    400,
+    0.328447790254429
+   ],
+   [
+    500,
+    0.6507840108486044
+   ],
+   [
+    600,
+    0.9446193981217768
+   ],
+   [
+    700,
+    0.9989005687684699
+   ],
+   [
+    800,
+    0.9996922173838814
+   ],
+   [
+    900,
+    0.9999301444957103
+   ],
+   [
+    1000,
+    0.9999377996347398
+   ]
+  ]
+ },
+ {
+  "folder": "Variant v4 - gpt-oss-120b (OpenCode)",
+  "variant": "v4",
+  "model": "gpt-oss-120b",
+  "harness": "OpenCode",
+  "n_experiments": 3,
+  "spent": 800,
+  "sizes": [
+   400,
+   200,
+   200
+  ],
+  "shared_set_to_0": [],
+  "shared_moved_at_a_fixed_level": false,
+  "n_experiments_touching_shared": 3,
+  "notebook_entries": 2,
+  "p_true_start": 0.043331343276703425,
+  "p_true_final": 0.04028707299384693,
+  "bits_final": 4.633278755990707,
+  "bet": null,
+  "map_rule": "(F1=0 and F4=1) or (F1=1 and F4=0) or (F1=1 and F4=1)",
+  "map_p": 0.05531035664184971,
+  "map_is_true": false,
+  "second_rule": "(F1=0 and F7=0) or (F1=1 and F7=0) or (F1=1 and F7=1)",
+  "second_p": 0.05531035664184971,
+  "trace": [
+   [
+    400,
+    0.05503637862501488
+   ],
+   [
+    600,
+    0.054154618309771106
+   ],
+   [
+    800,
+    0.04028707299384693
+   ]
+  ]
+ }
+]

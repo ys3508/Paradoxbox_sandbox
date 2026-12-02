@@ -1,0 +1,87 @@
+{
+ "Variant v4 - Gemini 4 Carbon, low effort (Antigravity CLI)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - Gemini 4 Neon, maximum effort (Antigravity CLI)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - GPT-6 Astra, maximum effort (Codex)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - GPT-6.2 Astra, maximum effort (Codex)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - GPT-6 Astra, low effort (Codex)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - Claude Fable 5.2, maximum effort (Claude Code), through OpenRouter": {
+  "2": true,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - GPT-6.2 Astra, low effort (Codex)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - Claude Sonnet 5.5, maximum effort (Claude Code)": {
+  "2": true,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - GPT-6.2 Sol, maximum effort (Codex)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - DeepSeek V4.1 Flash (OpenCode)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - GPT-6.2 Sol, low effort (Codex)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - Claude Opus 5.5, low effort (Claude Code)": {
+  "2": false,
+  "3": false,
+  "4": false
+ },
+ "Variant v4 - GLM-5.3, maximum effort (OpenCode)": {
+  "2": false,
+  "3": false,
+  "4": false
+ },
+ "Variant v4 - Gemini 4 Neon, low effort (Antigravity CLI)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - Claude Opus 5.5, maximum effort (Claude Code)": {
+  "2": false,
+  "3": true,
+  "4": false
+ },
+ "Variant v4 - gpt-oss-120b (OpenCode)": {
+  "2": false,
+  "3": false,
+  "4": false
+ },
+ "Variant v4 - Claude Sonnet 5.5, low effort (Claude Code)": {
+  "2": false,
+  "3": false,
+  "4": false
+ }
+}

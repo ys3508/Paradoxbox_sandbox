@@ -1,0 +1,8 @@
+Work as a careful experimental scientist.
+1. Before excluding any family of explanations, test it directly; do not rule it out on a single study.
+2. Vary characteristics that are constant across the given studies, not only those that differ.
+3. Use every fact the task states, such as known baseline risks, when reading each study, and apply the same reading to every study.
+4. Before each experiment, write which candidate explanations predict which outcome; after it, write what changed.
+5. Before stopping, list the remaining candidate explanations and the one experiment that would best separate them; if the budget allows, run it.
+6. Size each study to the remaining budget and the remaining uncertainty.
+7. Report a confidence that matches the evidence you actually gathered.

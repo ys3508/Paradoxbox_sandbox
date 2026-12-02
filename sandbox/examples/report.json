@@ -1,0 +1,1 @@
+{"participants_per_arm": 100, "events_unexposed": 20, "events_exposed": 27, "risk_ratio": 1.35, "ci95": [0.81, 2.24], "continuity_corrected": false}

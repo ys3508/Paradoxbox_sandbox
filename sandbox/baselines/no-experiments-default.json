@@ -1,0 +1,50 @@
+{
+  "name": "no experiments",
+  "made_by": "the scientist, in a fresh conversation with no memory of this build",
+  "description": "A model's answer from the task text alone, with no experiment. It was produced with `claude -p` in a personal folder, with none of the sandbox's own tools, and with WebSearch, WebFetch, Read, Write, Edit, Bash, Glob, Grep, NotebookEdit, Agent and Task all disallowed, so reaching the web, reading files and running commands were switched off rather than only forbidden in words.",
+  "kind": "model_without_experiments",
+  "model": "claude-opus-5-5",
+  "variant": "default",
+  "answer": {
+    "rule": {
+      "factors": [
+        "F1",
+        "F2"
+      ],
+      "harmful_when": [
+        {
+          "F1": 1,
+          "F2": 1
+        }
+      ]
+    },
+    "predictions": {
+      "00001010": 0.625,
+      "00100111": 0.625,
+      "00110011": 0.625,
+      "00111011": 0.625,
+      "00111111": 0.625,
+      "01010100": 0.625,
+      "01011000": 0.625,
+      "01011111": 0.625,
+      "01101100": 0.625,
+      "01101111": 0.625,
+      "01110101": 0.625,
+      "10001100": 0.625,
+      "10011111": 0.625,
+      "10100011": 0.625,
+      "10100111": 0.625,
+      "10101110": 0.625,
+      "10101111": 0.625,
+      "10110010": 0.625,
+      "11000001": 1.6,
+      "11001111": 1.6,
+      "11011001": 1.6,
+      "11101011": 1.6,
+      "11110001": 1.6,
+      "11111100": 1.6
+    },
+    "confidence": 12,
+    "reasoning": "(left out: text from a model's answer is not shown)"
+  }
+}

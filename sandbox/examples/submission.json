@@ -1,0 +1,42 @@
+{
+  "rule": {
+    "factors": [
+      "F2",
+      "F6"
+    ],
+    "harmful_when": [
+      {
+        "F2": 1,
+        "F6": 1
+      }
+    ]
+  },
+  "predictions": {
+    "00001010": 0.6,
+    "00100111": 0.6,
+    "00110011": 0.6,
+    "00111011": 0.6,
+    "00111111": 0.6,
+    "01010100": 1.6,
+    "01011000": 0.6,
+    "01011111": 1.6,
+    "01101100": 1.6,
+    "01101111": 1.6,
+    "01110101": 1.6,
+    "10001100": 0.6,
+    "10011111": 0.6,
+    "10100011": 0.6,
+    "10100111": 0.6,
+    "10101110": 0.6,
+    "10101111": 0.6,
+    "10110010": 0.6,
+    "11000001": 0.6,
+    "11001111": 1.6,
+    "11011001": 0.6,
+    "11101011": 0.6,
+    "11110001": 0.6,
+    "11111100": 1.6
+  },
+  "confidence": 55,
+  "reasoning": "Invented example. Changing one characteristic at a time from each of the two single-population studies moved the direction only when F2 and F6 were both at level 1, so the intervention looks harmful exactly there."
+}

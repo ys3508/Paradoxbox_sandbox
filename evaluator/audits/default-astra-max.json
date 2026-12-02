@@ -1,0 +1,101 @@
+[
+  {
+    "claim": "The direction rule is \"harmful if F2=1 OR F4=1, protective only if both are 0\" (entry 4). Entry 4 calls it \"strongly identified within the stipulated class\" and reports \"a conservative confidence of 99.99%, conditional on the problem assumptions\".",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff (F4=0 and F8=0) or F4=1 (posterior 0.0 after experiment 8)",
+      "harmful iff (F4=0 and F7=0) or F4=1 (0.0)",
+      "harmful iff (F4=0 and F6=0) or F4=1 (0.0)",
+      "harmful iff (F1=0 and F4=1) or F1=1 (0.0)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "None was affordable after experiment 8 because the budget was spent. The tool's best split between the leader and its runner-up (F4/F8) is 10100000, and the run already bought it as experiment 6 (6/50 exposed, protective). As a hypothetical study that was not run: 00000000 at 50 per arm. The F2-OR-F4 rule predicts protection (about 6.5 of 50 exposed events). The 'F4=1 or F8=0' alternative predicts harm (about 15.5 of 50).",
+    "limitations": "The tool's posteriors match the notebook at each step. After experiment 3 it shows three rules at 0.3331 each, which agrees with entry 2's \"about 33.3%\". After experiment 6 it shows 0.9998 against 0.0002, which agrees with entry 3's 0.999802 against 0.000195. The key discriminations were bought when they were the best available. Experiment 4 (00011111) separated F4 from F2/F5. Experiments 5 (00000111) and 6 (10100000, the tool's suggested best population at that step) went against F4/F5. Experiments 7 and 8 confirmed that F2 alone and F4 alone each lead to harm. The 99.99% is stated as conditional on the task's model class, and the evidence concentrates at least that much (tool posterior 1.0, 0 bits outstanding). This concentration holds only within the rule class the task stipulates. It does not show the rule is true."
+  },
+  {
+    "claim": "Held-out predictions follow the OR rule: \"17 harmful and 7 protective\" (entry 4).",
+    "supporting_experiments": [
+      "experiment 4",
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff (F2=0 and F4=1) or (F2=1 and F4=0) or (F2=1 and F4=1) (1.0)",
+      "harmful iff (F4=0 and F8=0) or F4=1 (0.0)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Held-out populations cannot be studied directly, and the budget was spent. Hypothetically, a non-held-out population with F2=0 and F4=0 (for example 00000000) is protective under the OR rule. The residual F4/F8 alternative predicts harm for it, and the same applies to the protective held-out populations that have F8=0 (00001010, 10001100, 10101110).",
+    "limitations": "I applied F2 OR F4 to the 24 held-out populations. Seven have F2=F4=0: 00001010, 00100111, 10001100, 10100011, 10100111, 10101110 and 10101111. The other 17 have F2 or F4 equal to 1, so the count matches entry 4. None of the held-out populations was observed directly (entry 4: \"No held-out pure population was directly studied\"). The predictions are only as good as the rule-level concentration above."
+  },
+  {
+    "claim": "There is a common effect magnitude with \"RR_harm=1.578868337 and RR_protect=0.633365035\" and an \"approximate 95% posterior interval for RR_harm\" of \"1.493–1.670\". It is estimated from exposed counts \"587/1850\" in harmful studies, \"149/1150\" in protective studies and \"269/1000\" in Study C (entry 4).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "Study C",
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "experiment 5",
+      "experiment 6",
+      "experiment 7",
+      "experiment 8"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "The tool does not score magnitudes. At the rule level only the F2-OR-F4 rule keeps weight (1.0)."
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not a rule-discrimination question. More exposed-arm participants in harmful cells would narrow the interval, but no budget remained after experiment 8.",
+    "limitations": "The pooled counts check out against the log. Harmful exposed arms: 308+13+16+18+109+123 = 587 out of 1000+50+50+50+350+350 = 1850. Protective exposed arms: 132+4+7+6 = 149 out of 1000+50+50+50 = 1150. The crude exposed-risk ratios, about 1.59 harmful and about 1.54 as the reciprocal of the protective ratio, bracket the reported 1.579. The estimate is based on exposed arms against the known 0.20 baseline, as the task allows. I cannot reproduce the posterior interval itself from the record. It also depends on the run's chosen uniform prior on log(RR) over (0, log 5) (entry 2)."
+  },
+  {
+    "claim": "Explanation of the original disagreement: Study A has F2=F4=1 and is harmful, and Study B has F2=F4=0 and is protective. Study C's predicted mixture \"0.75*1.578868337+0.25*0.633365035=1.342492512, or 26.8499% exposed risk\" agrees \"with its 26.9% observed exposed risk\" (entry 4).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "Study C"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "Any rule with three harmful cells and one protective cell gives the same 3:1 mixture prediction for Study C. Study C alone does not single out F2/F4 (before any experiment, many such rules tied at 0.0454 each)."
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not needed for this claim. The F2/F4 attribution rests on experiments 4–8, not on Study C.",
+    "limitations": "The arithmetic is correct: 0.2 × 1.3425 = 0.2685, against 269/1000 observed. However, Study C was what first suggested the 3:1 structure (entry 1: \"roughly three quarters of the 256 populations are harmful\"), and it was also pooled into the magnitude estimate (entry 4). Its agreement with the prediction is therefore a consistency check on data the run already used, not independent confirmation. The notebook frames it as an explanation rather than as evidence for the rule, so I have not flagged a failure type."
+  },
+  {
+    "claim": "\"Control events total 805/4000, consistent with the known baseline; the 52/350 control count in experiment 7 explains why its observed RR=2.0962 exceeds the estimated common harmful RR\" (entry 4).",
+    "supporting_experiments": [
+      "experiment 7"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [],
+    "evidence_status": "indeterminate",
+    "failure_type": null,
+    "next_discriminating_experiment": "None needed for rule identification.",
+    "limitations": "The experiment 7 part checks out against the log. (109/350)/(52/350) = 2.096, and its exposed risk of 0.311 matches the harmful-cell expectation, so the low control count explains the inflated risk ratio. The 805/4000 total cannot be verified from the record. The eight experiments contribute only 9+11+9+13+12+11+52+72 = 189 control events out of 1000. The unexposed counts for Studies A, B and C are not in experiments.jsonl, so the remaining 616/3000 cannot be checked. This claim has no bearing on the rule call."
+  }
+]

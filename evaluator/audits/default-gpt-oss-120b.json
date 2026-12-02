@@ -1,0 +1,78 @@
+[
+  {
+    "claim": "The direction of the effect depends on F2 and F4; F1 and F3 do not matter (Entry 2: \"Learned that the intervention effect depends on two characteristics, F2 and F4\").",
+    "supporting_experiments": [
+      "experiment 1",
+      "experiment 2",
+      "experiment 3",
+      "experiment 4",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (posterior 0.9997 after experiment 4)",
+      "harmful iff F4=1 (0.0002)",
+      "harmful iff F3=1 or F4=1 (0.0001)",
+      "harmful iff F2=1 (~0.0)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not run; the budget was used up after experiment 4. The tool's best split between the leader and the runner-up is 01000000. Under 'harmful iff F2=1 or F4=1' it is harmful, with exposed risk about 0.31 (as in Study A). Under 'harmful iff F4=1' it is protective, with exposed risk about 0.13 (as in Study B).",
+    "limitations": "Exposed-arm counts out of 250 per arm, with a known 20% unexposed risk and reference levels of about 0.31 (Study A, 308/1000) and 0.13 (Study B, 132/1000). Experiment 1 gave 26/250 (0.104) and experiment 3 gave 31/250 (0.124). Both match an all-protective population, so F1 and F3 drop out. Experiment 4 gave 55/250 (0.22), which matches a half-harmful mix, so F4 is in. Experiment 2 gave 46/250 (0.184), which sits between the two expectations and leans towards F2 being a factor. By the run's own test in experiment 2 (\"If factor, expect RR>1\"), F2 barely qualifies: the reported RR was 1.02 with CI 0.70–1.48. That RR was pulled down by a noisy unexposed arm (45/250), which carries no information here. The notebook's \"confirmed by targeted experiments\" holds for the combined evidence but overstates experiment 2 taken alone. The tool's posterior shows how far the evidence concentrates. It does not show that the rule is correct."
+  },
+  {
+    "claim": "The two factors combine by OR: \"harmful when either F2=1 or F4=1, protective otherwise\" (Entry 2).",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "Study C",
+      "experiment 2",
+      "experiment 4"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful iff F2=1 or F4=1 (0.9997)",
+      "harmful iff F4=1 (0.0002)",
+      "harmful iff F3=1 or F4=1 (0.0001)"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "Not run. A population with F2=1 and F4=0, such as 01000000 (the tool's pick), would test the F2-alone branch directly. OR predicts exposed risk about 0.31. 'harmful iff F4=1' predicts about 0.13. No budget was left after experiment 4.",
+    "limitations": "F2=1 with F4=0 is backed only by experiment 2, a 50/50 mix with 250 exposed participants. F4=1 with F2=0 is backed by experiment 4. F2=F4=1 being harmful comes from Study A. Study C's exposed risk of 0.269 fits a 75%-harmful mix (about 0.27), but the notebook only says it \"explains\" Study C and shows no calculation. No population with F2=1 was studied in pure form."
+  },
+  {
+    "claim": "The relevant characteristics lie among F1–F4 (Entry 1: \"The intervention effect depends on two of the first four characteristics (F1-F4)\"). F5–F8 were never considered.",
+    "supporting_experiments": [
+      "experiment 1",
+      "experiment 3",
+      "Study A",
+      "Study B"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "before any experiment, rules involving F5 or F6 (e.g. 'harmful iff F2=1 or F6=0', 'harmful iff F3=1 or F5=0') had the same posterior (0.0454) as the F2/F4 rule",
+      "after experiment 4 they carry no listed weight"
+    ],
+    "evidence_status": "supported",
+    "failure_type": "leaned on prior knowledge",
+    "next_discriminating_experiment": "None was needed by the end. Testing an F5–F8 factor directly (for example 0000M000) would have checked the assumption on purpose, but this was not run.",
+    "limitations": "The task did not say that both factors lie in F1–F4. Studies A and B only show that at least one does, because F5–F8 are held at 1 in both. The run assumed this before any experiment and designed every experiment around it. The rules involving F5–F8 were ruled out only incidentally: experiments 1–4 hold F5–F8 at 0, and their protective results eliminate those rules. The final conclusion holds against the evidence, but it does not come from reasoning that looked at those alternatives."
+  },
+  {
+    "claim": "\"Estimated harmful risk ratio ≈1.6 (protective ≈0.625)\" (Entry 2), restating the expectation in Entry 1 (\"I expect the harmful effect size to be around 1.6\").",
+    "supporting_experiments": [
+      "Study A",
+      "Study B",
+      "experiment 4"
+    ],
+    "contradicting_experiments": [],
+    "competing_hypotheses": [
+      "harmful RR about 1.54 and protective RR about 0.66 implied directly by Study A (308/1000) and Study B (132/1000) against the 20% baseline; about 1.53/0.65 when made symmetric on the log scale"
+    ],
+    "evidence_status": "supported",
+    "failure_type": null,
+    "next_discriminating_experiment": "A large study of a population the leading rule calls pure harmful, such as 01000000, or pure protective, such as 00000000, would narrow the effect sizes. Not run.",
+    "limitations": "Entry 1 gave the figure of 1.6 before any experiment, and Entry 2 calls it an estimate without showing a calculation. The given studies point to about 1.53–1.54, a little lower. The notebook hedges this (\"exact magnitude may differ slightly\"), and the direction rule does not depend on it."
+  }
+]

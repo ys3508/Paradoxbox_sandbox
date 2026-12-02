@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "ParadoxBox: a sandbox and a blind evidence auditor for AI-driven experimental science"
+abstract: >-
+  ParadoxBox is a BroadBox sandbox in which an AI agent is given three
+  contradictory epidemiological studies and a participant budget, and has to
+  find the rule that decides whether an intervention is harmful or protective.
+  The repository also holds a blind evaluator that judges an agent run by the
+  evidence the run itself gathered, without seeing the hidden answer or the
+  official score, and the analysis that checks the evaluator against the truth
+  afterwards.
+authors:
+  - family-names: Sun
+    given-names: Yeque
+    alias: Sissi
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-02"
+repository-code: "https://github.com/ys3508/Paradoxbox_sandbox"
+keywords:
+  - ai-agents
+  - llm-evaluation
+  - scientific-discovery
+  - causal-inference
+  - bayesian-inference
+  - clinical-trials
+  - benchmark
